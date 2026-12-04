@@ -7,7 +7,7 @@ import { GraduationCap } from 'lucide-react';
 
 export const StudentTools: React.FC = () => {
   const studentCalculators = CALCULATORS.filter((calc) =>
-    ['percentage', 'cgpa', 'gpa', 'attendance', 'age'].includes(calc.id)
+    calc.category === 'Student' || calc.id === 'age'
   );
 
   return (

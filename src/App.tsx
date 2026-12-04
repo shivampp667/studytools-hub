@@ -24,6 +24,8 @@ import { BMICalculatorPage } from './pages/calculators/BMICalculatorPage';
 import { UnitConverterPage } from './pages/calculators/UnitConverterPage';
 import { ProfitLossCalculatorPage } from './pages/calculators/ProfitLossCalculatorPage';
 
+import { AcademicPlanner } from './pages/calculators/AcademicPlanner';
+
 export const App: React.FC = () => {
   return (
     <Routes>
@@ -41,6 +43,10 @@ export const App: React.FC = () => {
         <Route path="calculators/unit-converter" element={<UnitConverterPage />} />
         <Route path="calculators/profit-loss-calculator" element={<ProfitLossCalculatorPage />} />
         
+        <Route path="calculators/weighted-planner" element={<AcademicPlanner key="weighted" mode="weighted" />} />
+        <Route path="calculators/target-planner" element={<AcademicPlanner key="target" mode="target" />} />
+        <Route path="calculators/backlog-planner" element={<AcademicPlanner key="backlog" mode="backlog" />} />
+        <Route path="calculators/placement-planner" element={<AcademicPlanner key="placement" mode="placement" />} />
         <Route path="student-tools" element={<StudentTools />} />
         <Route path="career-tools" element={<CareerTools />} />
         <Route path="resume-builder" element={<ResumeBuilderPage />} />

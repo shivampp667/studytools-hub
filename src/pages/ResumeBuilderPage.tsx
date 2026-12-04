@@ -81,6 +81,8 @@ export const ResumeBuilderPage: React.FC = () => {
     return defaultResumeData;
   });
 
+  const [template, setTemplate] = useState<'classic' | 'modern' | 'compact'>('classic');
+  const headerStyle = template === 'modern' ? 'border-blue-700 text-left' : template === 'compact' ? 'border-slate-400 text-left' : 'border-slate-900 text-center';
   const [newSkill, setNewSkill] = useState('');
   const [activeTab, setActiveTab] = useState<'form' | 'preview'>('form');
 
@@ -574,13 +576,14 @@ export const ResumeBuilderPage: React.FC = () => {
             <div className="sticky top-20 bg-slate-200 dark:bg-slate-800 p-4 sm:p-6 rounded-3xl border border-slate-300 dark:border-slate-700 shadow-inner">
               <div className="flex items-center justify-between mb-4 text-xs font-bold text-slate-500 uppercase tracking-wider">
                 <span>Live Document Preview</span>
+                <select aria-label="Resume template" value={template} onChange={e=>setTemplate(e.target.value as typeof template)} className="bg-white dark:bg-slate-900 rounded p-1"><option value="classic">Classic</option><option value="modern">Modern</option><option value="compact">Compact</option></select>
                 <span className="text-emerald-600 dark:text-emerald-400">Ready to Print</span>
               </div>
 
               {/* White Resume Page Paper */}
               <div className="bg-white text-slate-900 p-8 rounded-lg shadow-2xl min-h-[750px] font-sans text-xs leading-relaxed max-w-full overflow-hidden border border-slate-200">
                 {/* Header */}
-                <div className="border-b-2 border-slate-900 pb-4 mb-4 text-center">
+                <div className={`border-b-2 pb-4 mb-4 ${headerStyle}`}>
                   <h1 className="text-2xl font-bold uppercase tracking-wide text-slate-900 mb-1">
                     {resume.personalInfo.fullName || 'Your Full Name'}
                   </h1>
@@ -701,8 +704,8 @@ export const ResumeBuilderPage: React.FC = () => {
       </div>
 
       {/* Printable Sheet View (Visible Only During Browser Print) */}
-      <div className="hidden print:block font-sans text-slate-900 p-6 leading-relaxed">
-        <div className="border-b-2 border-slate-900 pb-3 mb-4 text-center">
+      <div className={`hidden print:block font-sans text-slate-900 ${template === 'compact' ? 'p-3 leading-tight' : 'p-6 leading-relaxed'}`}>
+        <div className={`border-b-2 pb-3 mb-4 ${headerStyle}`}>
           <h1 className="text-2xl font-bold uppercase tracking-wide mb-1">
             {resume.personalInfo.fullName}
           </h1>

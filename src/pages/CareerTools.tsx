@@ -30,6 +30,7 @@ export const CareerTools: React.FC = () => {
         </div>
 
         <div className="max-w-3xl mx-auto">
+          <Link to="/calculators/placement-planner" className="block mb-6 text-blue-500 font-semibold">Check placement eligibility →</Link>
           <div className="bg-[#F6F9FC] dark:bg-[#111827] rounded-2xl p-8 border border-[#E2E8F0] dark:border-[#263244] flex flex-col md:flex-row items-center justify-between gap-6 shadow-sm">
             <div className="flex items-start gap-4">
               <div className="p-3.5 rounded-xl bg-white dark:bg-[#182234] text-[#2563EB] dark:text-[#60A5FA] border border-[#E2E8F0] dark:border-[#263244] shadow-xs">

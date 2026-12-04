@@ -1,6 +1,11 @@
 import { CalculatorInfo } from '../types';
 
 export const CALCULATORS: CalculatorInfo[] = [
+  { id: 'weighted', name: 'Weighted CGPA Calculator', slug: 'weighted-planner', description: 'Calculate credit-weighted semester grades.', category: 'Student', iconName: 'GraduationCap', route: '/calculators/weighted-planner' },
+  { id: 'target', name: 'Target SGPA Calculator', slug: 'target-planner', description: 'Plan the SGPA needed to reach your CGPA goal.', category: 'Student', iconName: 'GraduationCap', route: '/calculators/target-planner' },
+  { id: 'backlog', name: 'Backlog Marks Calculator', slug: 'backlog-planner', description: 'Estimate marks required to pass.', category: 'Student', iconName: 'GraduationCap', route: '/calculators/backlog-planner' },
+  { id: 'placement', name: 'Placement Eligibility Checker', slug: 'placement-planner', description: 'Compare your grades against employer criteria.', category: 'Student', iconName: 'GraduationCap', route: '/calculators/placement-planner' },
+
   {
     id: 'percentage',
     name: 'Percentage Calculator',
