@@ -86,36 +86,36 @@ export const SearchModal: React.FC<SearchModalProps> = ({ isOpen, onClose }) => 
   };
 
   const renderIcon = (type: SearchItem['iconType']) => {
-    if (type === 'resume') return <FileText className="w-5 h-5 text-emerald-600 dark:text-emerald-400" />;
-    if (type === 'career') return <Briefcase className="w-5 h-5 text-emerald-600 dark:text-emerald-400" />;
-    return <Calculator className="w-5 h-5 text-emerald-600 dark:text-emerald-400" />;
+    if (type === 'resume') return <FileText className="w-5 h-5 text-orange-600 dark:text-orange-400" />;
+    if (type === 'career') return <Briefcase className="w-5 h-5 text-orange-600 dark:text-orange-400" />;
+    return <Calculator className="w-5 h-5 text-orange-600 dark:text-orange-400" />;
   };
 
   return (
     <div className="fixed inset-0 z-50 flex items-start justify-center pt-16 sm:pt-24 px-4 bg-slate-900/60 backdrop-blur-sm transition-opacity animate-in fade-in">
-      <div className="w-full max-w-2xl bg-white dark:bg-[#102a23] rounded-2xl shadow-2xl border border-[#E2E8F0] dark:border-[#25463b] overflow-hidden flex flex-col max-h-[80vh]">
+      <div className="w-full max-w-2xl bg-white dark:bg-[#20102f] rounded-2xl shadow-2xl border border-[#efc9b3] dark:border-[#43275c] overflow-hidden flex flex-col max-h-[80vh]">
         {/* Input Bar */}
-        <div className="relative flex items-center px-4 py-3.5 border-b border-[#E2E8F0] dark:border-[#25463b]">
-          <Search className="w-5 h-5 text-[#047857] dark:text-[#34d399] mr-3 shrink-0" />
+        <div className="relative flex items-center px-4 py-3.5 border-b border-[#efc9b3] dark:border-[#43275c]">
+          <Search className="w-5 h-5 text-[#d9381e] dark:text-[#ff9a7a] mr-3 shrink-0" />
           <input
             ref={inputRef}
             type="text"
             value={query}
             onChange={(e) => setQuery(e.target.value)}
             placeholder="Search calculators and tools (e.g. CGPA, Resume, Attendance, EMI)..."
-            className="w-full bg-transparent text-[#111827] dark:text-[#F8FAFC] placeholder-slate-400 focus:outline-none text-sm sm:text-base"
+            className="w-full bg-transparent text-[#2a1020] dark:text-[#fff1ea] placeholder-slate-400 focus:outline-none text-sm sm:text-base"
           />
           {query && (
             <button
               onClick={() => setQuery('')}
-              className="p-1 text-slate-400 hover:text-[#111827] dark:hover:text-white"
+              className="p-1 text-slate-400 hover:text-[#2a1020] dark:hover:text-white"
             >
               <X className="w-4 h-4" />
             </button>
           )}
           <button
             onClick={onClose}
-            className="ml-2 px-2 py-1 text-xs font-semibold text-slate-500 bg-[#F6F9FC] dark:bg-[#19382e] rounded-lg hover:bg-slate-200 dark:hover:bg-[#202736] border border-[#E2E8F0] dark:border-[#25463b]"
+            className="ml-2 px-2 py-1 text-xs font-semibold text-slate-500 bg-[#fff4ec] dark:bg-[#182234] rounded-lg hover:bg-slate-200 dark:hover:bg-[#202736] border border-[#efc9b3] dark:border-[#43275c]"
           >
             ESC
           </button>
@@ -129,34 +129,34 @@ export const SearchModal: React.FC<SearchModalProps> = ({ isOpen, onClose }) => 
                 <button
                   key={item.id}
                   onClick={() => handleSelect(item.route)}
-                  className="w-full text-left p-3 rounded-xl hover:bg-[#ecfdf5]/70 dark:hover:bg-[#19382e] border border-transparent hover:border-[#d1fae5] dark:hover:border-[#25463b] transition-all flex items-center justify-between group"
+                  className="w-full text-left p-3 rounded-xl hover:bg-[#fff4ec]/70 dark:hover:bg-[#182234] border border-transparent hover:border-[#ffe6d6] dark:hover:border-[#43275c] transition-all flex items-center justify-between group"
                 >
                   <div className="flex items-start gap-3">
-                    <div className="p-2 rounded-lg bg-[#ecfdf5] dark:bg-[#081b17] text-[#047857] dark:text-[#34d399] mt-0.5 border border-[#d1fae5]/70 dark:border-[#25463b]">
+                    <div className="p-2 rounded-lg bg-[#fff4ec] dark:bg-[#150a1f] text-[#d9381e] dark:text-[#ff9a7a] mt-0.5 border border-[#ffe6d6]/70 dark:border-[#43275c]">
                       {renderIcon(item.iconType)}
                     </div>
                     <div>
                       <div className="flex items-center gap-2">
-                        <span className="font-semibold text-sm text-[#111827] dark:text-[#F8FAFC] group-hover:text-[#047857] dark:group-hover:text-[#34d399] transition-colors">
+                        <span className="font-semibold text-sm text-[#2a1020] dark:text-[#fff1ea] group-hover:text-[#d9381e] dark:group-hover:text-[#ff9a7a] transition-colors">
                           {item.name}
                         </span>
                         <Badge variant="blue">
                           {item.category}
                         </Badge>
                       </div>
-                      <p className="text-xs text-[#64748B] dark:text-[#94A3B8] mt-0.5 line-clamp-1">
+                      <p className="text-xs text-[#6a4558] dark:text-[#d0b4c4] mt-0.5 line-clamp-1">
                         {item.description}
                       </p>
                     </div>
                   </div>
-                  <ArrowRight className="w-4 h-4 text-slate-400 group-hover:text-[#047857] dark:group-hover:text-[#34d399] group-hover:translate-x-1 transition-all shrink-0 ml-3" />
+                  <ArrowRight className="w-4 h-4 text-slate-400 group-hover:text-[#d9381e] dark:group-hover:text-[#ff9a7a] group-hover:translate-x-1 transition-all shrink-0 ml-3" />
                 </button>
               ))}
             </div>
           ) : (
             <div className="py-12 text-center">
               <Calculator className="w-12 h-12 text-slate-300 dark:text-slate-700 mx-auto mb-3" />
-              <p className="text-base font-bold text-[#111827] dark:text-slate-300">
+              <p className="text-base font-bold text-[#2a1020] dark:text-slate-300">
                 No calculators or tools found
               </p>
               <p className="text-xs sm:text-sm text-slate-500 dark:text-slate-400 mt-1">

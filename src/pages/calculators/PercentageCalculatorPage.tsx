@@ -135,10 +135,10 @@ export const PercentageCalculatorPage: React.FC = () => {
             <div className="mt-8 p-6 rounded-xl bg-[#F7F8F6] dark:bg-[#111514] border border-[#E5E8E5] dark:border-[#2A3430]">
               <div className="flex items-center justify-between flex-wrap gap-4">
                 <div>
-                  <span className="text-xs font-semibold uppercase tracking-wider text-[#047857] dark:text-[#10b981]">
+                  <span className="text-xs font-semibold uppercase tracking-wider text-[#d9381e] dark:text-[#ff6b4a]">
                     Your Percentage Result
                   </span>
-                  <div className="text-4xl sm:text-5xl font-bold text-[#047857] dark:text-[#10b981] mt-1">
+                  <div className="text-4xl sm:text-5xl font-bold text-[#d9381e] dark:text-[#ff6b4a] mt-1">
                     {result.data.formattedPercentage}
                   </div>
                   <p className="text-sm text-[#626966] dark:text-[#A2ABA6] mt-1">
@@ -147,7 +147,7 @@ export const PercentageCalculatorPage: React.FC = () => {
                 </div>
 
                 <div className="p-4 rounded-lg bg-white dark:bg-[#181E1C] border border-[#E5E8E5] dark:border-[#2A3430] text-center min-w-[140px]">
-                  <Award className="w-6 h-6 text-[#047857] dark:text-[#10b981] mx-auto mb-1" />
+                  <Award className="w-6 h-6 text-[#d9381e] dark:text-[#ff6b4a] mx-auto mb-1" />
                   <span className="text-xs font-medium text-[#626966] dark:text-[#A2ABA6] uppercase">
                     Grade Status
                   </span>
@@ -167,7 +167,7 @@ export const PercentageCalculatorPage: React.FC = () => {
               <div className="mt-6">
                 <div className="w-full bg-[#E5E8E5] dark:bg-[#2A3430] rounded-full h-2.5 overflow-hidden">
                   <div
-                    className="bg-[#047857] dark:bg-[#10b981] h-full rounded-full transition-all duration-500"
+                    className="bg-[#d9381e] dark:bg-[#ff6b4a] h-full rounded-full transition-all duration-500"
                     style={{ width: `${Math.min(100, Math.max(0, result.data.percentage))}%` }}
                   />
                 </div>
@@ -189,7 +189,7 @@ export const PercentageCalculatorPage: React.FC = () => {
             <h3 className="text-base font-bold text-[#171A19] dark:text-[#EAEFEA] mt-6 mb-2">
               Percentage Formula
             </h3>
-            <div className="p-3.5 rounded-lg bg-[#F7F8F6] dark:bg-[#111514] font-mono text-sm text-[#047857] dark:text-[#10b981] border border-[#E5E8E5] dark:border-[#2A3430] mb-3">
+            <div className="p-3.5 rounded-lg bg-[#F7F8F6] dark:bg-[#111514] font-mono text-sm text-[#d9381e] dark:text-[#ff6b4a] border border-[#E5E8E5] dark:border-[#2A3430] mb-3">
               {content.formula}
             </div>
             <p className="text-sm text-[#626966] dark:text-[#A2ABA6] leading-relaxed">

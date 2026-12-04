@@ -137,10 +137,10 @@ export const DiscountCalculatorPage: React.FC = () => {
           {result.isValid && result.data && (
             <div className="mt-8 grid grid-cols-1 sm:grid-cols-2 gap-4 animate-in fade-in">
               <div className="p-6 rounded-xl bg-[#F7F8F6] dark:bg-[#111514] border border-[#E5E8E5] dark:border-[#2A3430]">
-                <span className="text-xs font-semibold uppercase tracking-wider text-[#047857] dark:text-[#10b981]">
+                <span className="text-xs font-semibold uppercase tracking-wider text-[#d9381e] dark:text-[#ff6b4a]">
                   You Save (Discount Amount)
                 </span>
-                <div className="text-3xl sm:text-4xl font-bold text-[#047857] dark:text-[#10b981] mt-1">
+                <div className="text-3xl sm:text-4xl font-bold text-[#d9381e] dark:text-[#ff6b4a] mt-1">
                   {result.data.formattedDiscountAmount}
                 </div>
               </div>
@@ -163,7 +163,7 @@ export const DiscountCalculatorPage: React.FC = () => {
             <h2 className="text-xl font-bold text-[#171A19] dark:text-[#EAEFEA] mb-3">
               Discount Formula
             </h2>
-            <div className="p-3.5 rounded-lg bg-[#F7F8F6] dark:bg-[#111514] font-mono text-sm text-[#047857] dark:text-[#10b981] border border-[#E5E8E5] dark:border-[#2A3430] mb-3 whitespace-pre-line">
+            <div className="p-3.5 rounded-lg bg-[#F7F8F6] dark:bg-[#111514] font-mono text-sm text-[#d9381e] dark:text-[#ff6b4a] border border-[#E5E8E5] dark:border-[#2A3430] mb-3 whitespace-pre-line">
               {content.formula}
             </div>
             <p className="text-sm text-[#626966] dark:text-[#A2ABA6] leading-relaxed">

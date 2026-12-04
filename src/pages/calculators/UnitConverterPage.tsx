@@ -130,7 +130,7 @@ export const UnitConverterPage: React.FC = () => {
               onClick={() => handleCategoryChange(cat)}
               className={`px-3.5 py-1.5 rounded-lg text-xs font-medium capitalize transition-colors shrink-0 ${
                 category === cat
-                  ? 'bg-[#047857] text-white'
+                  ? 'bg-[#d9381e] text-white'
                   : 'bg-white dark:bg-[#181E1C] text-[#626966] dark:text-[#A2ABA6] hover:bg-[#F7F8F6] dark:hover:bg-[#172554] border border-[#E5E8E5] dark:border-[#2A3430]'
               }`}
             >
@@ -174,7 +174,7 @@ export const UnitConverterPage: React.FC = () => {
             <div className="sm:col-span-2 flex justify-center pt-4 sm:pt-0">
               <button
                 onClick={handleSwap}
-                className="p-2.5 rounded-lg bg-[#ecfdf5] dark:bg-[#172554] text-[#047857] dark:text-[#10b981] hover:bg-[#047857] hover:text-white transition-all border border-[#d1fae5] dark:border-[#022c22]"
+                className="p-2.5 rounded-lg bg-[#fff4ec] dark:bg-[#172554] text-[#d9381e] dark:text-[#ff6b4a] hover:bg-[#d9381e] hover:text-white transition-all border border-[#ffe6d6] dark:border-[#1E3A8A]"
                 title="Swap Units"
               >
                 <ArrowLeftRight className="w-5 h-5" />
@@ -198,7 +198,7 @@ export const UnitConverterPage: React.FC = () => {
                 <label className="text-sm font-medium text-[#171A19] dark:text-[#EAEFEA]">
                   Converted Result
                 </label>
-                <div className="w-full rounded-lg border border-[#E5E8E5] dark:border-[#2A3430] bg-[#F7F8F6] dark:bg-[#111514] px-4 py-2.5 text-base font-bold text-[#047857] dark:text-[#10b981]">
+                <div className="w-full rounded-lg border border-[#E5E8E5] dark:border-[#2A3430] bg-[#F7F8F6] dark:bg-[#111514] px-4 py-2.5 text-base font-bold text-[#d9381e] dark:text-[#ff6b4a]">
                   {result.isValid && typeof result.data === 'number'
                     ? `${result.data.toLocaleString(undefined, { maximumFractionDigits: 6 })} ${toUnit}`
                     : '---'}
@@ -226,7 +226,7 @@ export const UnitConverterPage: React.FC = () => {
             <h2 className="text-xl font-bold text-[#171A19] dark:text-[#EAEFEA] mb-3">
               Unit Conversion Logic
             </h2>
-            <div className="p-3.5 rounded-lg bg-[#F7F8F6] dark:bg-[#111514] font-mono text-sm text-[#047857] dark:text-[#10b981] border border-[#E5E8E5] dark:border-[#2A3430] mb-3">
+            <div className="p-3.5 rounded-lg bg-[#F7F8F6] dark:bg-[#111514] font-mono text-sm text-[#d9381e] dark:text-[#ff6b4a] border border-[#E5E8E5] dark:border-[#2A3430] mb-3">
               {content.formula}
             </div>
             <p className="text-sm text-[#626966] dark:text-[#A2ABA6] leading-relaxed">

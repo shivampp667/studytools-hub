@@ -18,7 +18,7 @@ export const PrivacyPolicy: React.FC = () => {
 
         <div className="mb-8">
           <div className="flex items-center gap-3 mb-3">
-            <div className="p-2.5 rounded-lg bg-[#047857] text-white">
+            <div className="p-2.5 rounded-lg bg-[#d9381e] text-white">
               <ShieldCheck className="w-5 h-5" />
             </div>
             <h1 className="text-3xl sm:text-4xl font-bold text-[#171A19] dark:text-[#EAEFEA] tracking-tight">

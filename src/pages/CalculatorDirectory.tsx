@@ -34,10 +34,10 @@ export const CalculatorDirectory: React.FC = () => {
         <Breadcrumbs items={[{ label: 'Calculators' }]} />
 
         <div className="mb-8">
-          <h1 className="text-3xl sm:text-4xl font-extrabold text-[#111827] dark:text-[#F8FAFC] tracking-tight mb-3">
+          <h1 className="text-3xl sm:text-4xl font-extrabold text-[#2a1020] dark:text-[#fff1ea] tracking-tight mb-3">
             Calculator Directory
           </h1>
-          <p className="text-base text-[#64748B] dark:text-[#94A3B8] max-w-2xl">
+          <p className="text-base text-[#6a4558] dark:text-[#d0b4c4] max-w-2xl">
             Explore our full suite of client-side online calculators. Designed for precision, privacy, and speed.
           </p>
         </div>
@@ -46,13 +46,13 @@ export const CalculatorDirectory: React.FC = () => {
         <div className="flex flex-col md:flex-row items-stretch md:items-center justify-between gap-4 mb-8">
           {/* Search Box */}
           <div className="relative flex-1 max-w-md">
-            <Search className="w-5 h-5 text-[#64748B] dark:text-[#94A3B8] absolute left-3.5 top-1/2 -translate-y-1/2" />
+            <Search className="w-5 h-5 text-[#6a4558] dark:text-[#d0b4c4] absolute left-3.5 top-1/2 -translate-y-1/2" />
             <input
               type="text"
               value={query}
               onChange={(e) => setQuery(e.target.value)}
               placeholder="Search calculator name or category..."
-              className="w-full rounded-lg border border-[#E2E8F0] dark:border-[#25463b] bg-white dark:bg-[#102a23] pl-10 pr-4 py-2.5 text-sm text-[#111827] dark:text-[#F8FAFC] placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-[#047857]/20 focus:border-[#047857] dark:focus:border-[#34d399] transition-colors"
+              className="w-full rounded-lg border border-[#efc9b3] dark:border-[#43275c] bg-white dark:bg-[#20102f] pl-10 pr-4 py-2.5 text-sm text-[#2a1020] dark:text-[#fff1ea] placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-[#d9381e]/20 focus:border-[#d9381e] dark:focus:border-[#ff9a7a] transition-colors"
             />
           </div>
 
@@ -64,8 +64,8 @@ export const CalculatorDirectory: React.FC = () => {
                 onClick={() => setSelectedCategory(cat)}
                 className={`px-3.5 py-1.5 rounded-lg text-xs font-semibold transition-colors shrink-0 ${
                   selectedCategory === cat
-                    ? 'bg-[#047857] text-white shadow-xs'
-                    : 'bg-white dark:bg-[#102a23] text-[#64748B] dark:text-[#94A3B8] hover:bg-[#F6F9FC] dark:hover:bg-[#19382e] border border-[#E2E8F0] dark:border-[#25463b]'
+                    ? 'bg-[#d9381e] text-white shadow-xs'
+                    : 'bg-white dark:bg-[#20102f] text-[#6a4558] dark:text-[#d0b4c4] hover:bg-[#fff4ec] dark:hover:bg-[#182234] border border-[#efc9b3] dark:border-[#43275c]'
                 }`}
               >
                 {cat}
@@ -82,12 +82,12 @@ export const CalculatorDirectory: React.FC = () => {
             ))}
           </div>
         ) : (
-          <div className="py-16 text-center bg-white dark:bg-[#102a23] rounded-xl border border-[#E2E8F0] dark:border-[#25463b]">
-            <Calculator className="w-10 h-10 text-[#64748B] mx-auto mb-3" />
-            <h3 className="text-base font-bold text-[#111827] dark:text-[#F8FAFC]">
+          <div className="py-16 text-center bg-white dark:bg-[#20102f] rounded-xl border border-[#efc9b3] dark:border-[#43275c]">
+            <Calculator className="w-10 h-10 text-[#6a4558] mx-auto mb-3" />
+            <h3 className="text-base font-bold text-[#2a1020] dark:text-[#fff1ea]">
               No Calculators Found
             </h3>
-            <p className="text-sm text-[#64748B] dark:text-[#94A3B8] mt-1">
+            <p className="text-sm text-[#6a4558] dark:text-[#d0b4c4] mt-1">
               Try modifying your search keywords or switching category filters.
             </p>
             <Button

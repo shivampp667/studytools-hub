@@ -14,11 +14,11 @@ interface BreadcrumbsProps {
 export const Breadcrumbs: React.FC<BreadcrumbsProps> = ({ items }) => {
   return (
     <nav aria-label="Breadcrumb" className="mb-6">
-      <ol className="flex items-center flex-wrap text-sm text-[#64748B] dark:text-[#94A3B8] gap-1.5">
+      <ol className="flex items-center flex-wrap text-sm text-[#6a4558] dark:text-[#d0b4c4] gap-1.5">
         <li>
           <Link
             to="/"
-            className="flex items-center gap-1 hover:text-[#047857] dark:hover:text-[#34d399] transition-colors"
+            className="flex items-center gap-1 hover:text-[#d9381e] dark:hover:text-[#ff9a7a] transition-colors"
           >
             <Home className="w-4 h-4" />
             <span>Home</span>
@@ -33,12 +33,12 @@ export const Breadcrumbs: React.FC<BreadcrumbsProps> = ({ items }) => {
               {item.path ? (
                 <Link
                   to={item.path}
-                  className="hover:text-[#047857] dark:hover:text-[#34d399] transition-colors"
+                  className="hover:text-[#d9381e] dark:hover:text-[#ff9a7a] transition-colors"
                 >
                   {item.label}
                 </Link>
               ) : (
-                <span className="font-medium text-[#111827] dark:text-[#F8FAFC]" aria-current="page">
+                <span className="font-medium text-[#2a1020] dark:text-[#fff1ea]" aria-current="page">
                   {item.label}
                 </span>
               )}

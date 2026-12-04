@@ -104,7 +104,7 @@ export const Home: React.FC = () => {
       {/* ========================================================================= */}
       {/* 2. HERO SECTION WITH INTERACTIVE VISUAL & PATTERN BACKGROUND */}
       {/* ========================================================================= */}
-      <section className="theme-hero relative overflow-hidden bg-white dark:bg-[#081b17] border-b border-[#E2E8F0] dark:border-[#25463b] transition-colors">
+      <section className="sunset-hero relative overflow-hidden bg-white dark:bg-[#150a1f] border-b border-[#efc9b3] dark:border-[#43275c] transition-colors">
         {/* Subtle Blue Dot Grid Pattern */}
         <div className="absolute inset-0 bg-grid-pattern opacity-60 pointer-events-none" />
         
@@ -114,48 +114,48 @@ export const Home: React.FC = () => {
         <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16 lg:py-20">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
             {/* Left Column: Hero Content */}
-            <div className="theme-intro lg:col-span-7 text-left space-y-6">
+            <div className="lg:col-span-7 text-left space-y-6">
               {/* Hero Eyebrow */}
-              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#ecfdf5] dark:bg-[#102a23] border border-[#d1fae5] dark:border-[#25463b] shadow-2xs">
-                <Sparkles className="w-3.5 h-3.5 text-[#047857] dark:text-[#34d399]" />
-                <span className="text-[11px] font-bold tracking-wider text-[#047857] dark:text-[#34d399] uppercase">
+              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#fff4ec] dark:bg-[#20102f] border border-[#ffe6d6] dark:border-[#43275c] shadow-2xs">
+                <Sparkles className="w-3.5 h-3.5 text-[#d9381e] dark:text-[#ff9a7a]" />
+                <span className="text-[11px] font-bold tracking-wider text-[#d9381e] dark:text-[#ff9a7a] uppercase">
                   FREE TOOLS FOR STUDENTS & CAREERS
                 </span>
               </div>
 
               {/* Main Heading */}
-              <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-[#111827] dark:text-[#F8FAFC] tracking-tight leading-[1.15]">
-                Make every semester count.{' '}
-                <span className="text-[#047857] dark:text-[#34d399]">
+              <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-[#2a1020] dark:text-[#fff1ea] tracking-tight leading-[1.15]">
+                Everything You Need to{' '}
+                <span className="text-[#d9381e] dark:text-[#ff9a7a]">
                   Calculate, Create & Get Ahead.
                 </span>
               </h1>
 
               {/* Subheading */}
-              <p className="text-sm sm:text-base text-[#64748B] dark:text-[#94A3B8] leading-relaxed max-w-xl">
+              <p className="text-sm sm:text-base text-[#6a4558] dark:text-[#d0b4c4] leading-relaxed max-w-xl">
                 Free online tools for students, job seekers and everyday tasks — simple, fast and easy to use.
               </p>
 
               {/* Large Search Box */}
               <div className="max-w-xl">
-                <div className="relative flex items-center rounded-xl border border-[#E2E8F0] dark:border-[#25463b] bg-white dark:bg-[#102a23] px-4 py-3 shadow-sm hover:border-[#047857]/40 dark:hover:border-[#34d399]/40 focus-within:border-[#047857] dark:focus-within:border-[#34d399] focus-within:ring-2 focus-within:ring-[#047857]/10 transition-all">
-                  <Search className="w-4 h-4 text-[#64748B] dark:text-[#94A3B8] mr-3 shrink-0" />
+                <div className="relative flex items-center rounded-xl border border-[#efc9b3] dark:border-[#43275c] bg-white dark:bg-[#20102f] px-4 py-3 shadow-sm hover:border-[#d9381e]/40 dark:hover:border-[#ff9a7a]/40 focus-within:border-[#d9381e] dark:focus-within:border-[#ff9a7a] focus-within:ring-2 focus-within:ring-[#d9381e]/10 transition-all">
+                  <Search className="w-4 h-4 text-[#6a4558] dark:text-[#d0b4c4] mr-3 shrink-0" />
                   <input
                     type="text"
                     value={searchQuery}
                     onChange={(e) => setSearchQuery(e.target.value)}
                     placeholder="Search a calculator or tool..."
-                    className="w-full bg-transparent text-sm text-[#111827] dark:text-[#F8FAFC] placeholder-[#64748B]/60 dark:placeholder-[#94A3B8]/60 focus:outline-none"
+                    className="w-full bg-transparent text-sm text-[#2a1020] dark:text-[#fff1ea] placeholder-[#6a4558]/60 dark:placeholder-[#d0b4c4]/60 focus:outline-none"
                   />
                   {searchQuery ? (
                     <button
                       onClick={() => setSearchQuery('')}
-                      className="text-xs text-[#64748B] hover:text-[#111827] dark:hover:text-[#F8FAFC] px-2 py-0.5"
+                      className="text-xs text-[#6a4558] hover:text-[#2a1020] dark:hover:text-[#fff1ea] px-2 py-0.5"
                     >
                       Clear
                     </button>
                   ) : (
-                    <kbd className="hidden sm:inline-flex items-center px-2 py-0.5 text-[10px] font-medium text-slate-400 dark:text-slate-500 bg-slate-100 dark:bg-[#081b17] rounded border border-slate-200 dark:border-slate-800">
+                    <kbd className="hidden sm:inline-flex items-center px-2 py-0.5 text-[10px] font-medium text-slate-400 dark:text-slate-500 bg-slate-100 dark:bg-[#150a1f] rounded border border-slate-200 dark:border-slate-800">
                       Ctrl K
                     </kbd>
                   )}
@@ -163,35 +163,35 @@ export const Home: React.FC = () => {
               </div>
 
               {/* Quick Tools Chips */}
-              <div className="flex flex-wrap items-center gap-2 pt-1 text-xs text-[#64748B] dark:text-[#94A3B8]">
+              <div className="flex flex-wrap items-center gap-2 pt-1 text-xs text-[#6a4558] dark:text-[#d0b4c4]">
                 <span className="font-medium text-slate-400 dark:text-slate-500 mr-1">Quick tools:</span>
                 <button
                   onClick={() => handleChipClick('Percentage', '/calculators/percentage-calculator')}
-                  className="px-2.5 py-1 rounded-md bg-[#F6F9FC] dark:bg-[#102a23] hover:bg-[#ecfdf5] dark:hover:bg-[#19382e] text-[#111827] dark:text-[#F8FAFC] hover:text-[#047857] dark:hover:text-[#34d399] border border-[#E2E8F0] dark:border-[#25463b] hover:border-[#047857]/30 transition-all font-medium"
+                  className="px-2.5 py-1 rounded-md bg-[#fff4ec] dark:bg-[#20102f] hover:bg-[#fff4ec] dark:hover:bg-[#182234] text-[#2a1020] dark:text-[#fff1ea] hover:text-[#d9381e] dark:hover:text-[#ff9a7a] border border-[#efc9b3] dark:border-[#43275c] hover:border-[#d9381e]/30 transition-all font-medium"
                 >
                   Percentage
                 </button>
                 <button
                   onClick={() => handleChipClick('CGPA', '/calculators/cgpa-calculator')}
-                  className="px-2.5 py-1 rounded-md bg-[#F6F9FC] dark:bg-[#102a23] hover:bg-[#ecfdf5] dark:hover:bg-[#19382e] text-[#111827] dark:text-[#F8FAFC] hover:text-[#047857] dark:hover:text-[#34d399] border border-[#E2E8F0] dark:border-[#25463b] hover:border-[#047857]/30 transition-all font-medium"
+                  className="px-2.5 py-1 rounded-md bg-[#fff4ec] dark:bg-[#20102f] hover:bg-[#fff4ec] dark:hover:bg-[#182234] text-[#2a1020] dark:text-[#fff1ea] hover:text-[#d9381e] dark:hover:text-[#ff9a7a] border border-[#efc9b3] dark:border-[#43275c] hover:border-[#d9381e]/30 transition-all font-medium"
                 >
                   CGPA
                 </button>
                 <button
                   onClick={() => handleChipClick('Attendance', '/calculators/attendance-calculator')}
-                  className="px-2.5 py-1 rounded-md bg-[#F6F9FC] dark:bg-[#102a23] hover:bg-[#ecfdf5] dark:hover:bg-[#19382e] text-[#111827] dark:text-[#F8FAFC] hover:text-[#047857] dark:hover:text-[#34d399] border border-[#E2E8F0] dark:border-[#25463b] hover:border-[#047857]/30 transition-all font-medium"
+                  className="px-2.5 py-1 rounded-md bg-[#fff4ec] dark:bg-[#20102f] hover:bg-[#fff4ec] dark:hover:bg-[#182234] text-[#2a1020] dark:text-[#fff1ea] hover:text-[#d9381e] dark:hover:text-[#ff9a7a] border border-[#efc9b3] dark:border-[#43275c] hover:border-[#d9381e]/30 transition-all font-medium"
                 >
                   Attendance
                 </button>
                 <button
                   onClick={() => handleChipClick('GPA', '/calculators/gpa-calculator')}
-                  className="px-2.5 py-1 rounded-md bg-[#F6F9FC] dark:bg-[#102a23] hover:bg-[#ecfdf5] dark:hover:bg-[#19382e] text-[#111827] dark:text-[#F8FAFC] hover:text-[#047857] dark:hover:text-[#34d399] border border-[#E2E8F0] dark:border-[#25463b] hover:border-[#047857]/30 transition-all font-medium"
+                  className="px-2.5 py-1 rounded-md bg-[#fff4ec] dark:bg-[#20102f] hover:bg-[#fff4ec] dark:hover:bg-[#182234] text-[#2a1020] dark:text-[#fff1ea] hover:text-[#d9381e] dark:hover:text-[#ff9a7a] border border-[#efc9b3] dark:border-[#43275c] hover:border-[#d9381e]/30 transition-all font-medium"
                 >
                   GPA
                 </button>
                 <button
                   onClick={() => handleChipClick('Resume Builder', '/resume-builder')}
-                  className="px-2.5 py-1 rounded-md bg-[#ecfdf5] dark:bg-[#102a23] hover:bg-[#d1fae5] dark:hover:bg-[#19382e] text-[#047857] dark:text-[#34d399] border border-[#d1fae5] dark:border-[#25463b] transition-all font-semibold flex items-center gap-1"
+                  className="px-2.5 py-1 rounded-md bg-[#fff4ec] dark:bg-[#20102f] hover:bg-[#ffe6d6] dark:hover:bg-[#182234] text-[#d9381e] dark:text-[#ff9a7a] border border-[#ffe6d6] dark:border-[#43275c] transition-all font-semibold flex items-center gap-1"
                 >
                   <FileText className="w-3 h-3" />
                   Resume Builder
@@ -204,11 +204,11 @@ export const Home: React.FC = () => {
               ref={heroVisualRef}
               onMouseMove={handleMouseMove}
               onMouseLeave={handleMouseLeave}
-              className="theme-preview lg:col-span-5 flex justify-center items-center relative select-none py-6"
+              className="lg:col-span-5 flex justify-center items-center relative select-none py-6"
             >
               {/* Subtle Circular Decoration Behind Panel */}
-              <div className="absolute w-72 h-72 rounded-full border border-[#047857]/10 dark:border-[#34d399]/10 pointer-events-none" />
-              <div className="absolute w-96 h-96 rounded-full border border-dashed border-[#047857]/5 dark:border-[#34d399]/5 pointer-events-none" />
+              <div className="absolute w-72 h-72 rounded-full border border-[#d9381e]/10 dark:border-[#ff9a7a]/10 pointer-events-none" />
+              <div className="absolute w-96 h-96 rounded-full border border-dashed border-[#d9381e]/5 dark:border-[#ff9a7a]/5 pointer-events-none" />
 
               {/* Smart Tools Interactive Container */}
               <div
@@ -216,17 +216,17 @@ export const Home: React.FC = () => {
                   transform: `translate3d(${mouseOffset.x}px, ${mouseOffset.y}px, 0px)`,
                   transition: 'transform 0.2s cubic-bezier(0.16, 1, 0.3, 1)',
                 }}
-                className="w-full max-w-sm bg-white/90 dark:bg-[#102a23]/90 backdrop-blur-md rounded-2xl border border-[#E2E8F0] dark:border-[#25463b] p-5 shadow-xl shadow-slate-200/50 dark:shadow-none space-y-4"
+                className="w-full max-w-sm bg-white/90 dark:bg-[#20102f]/90 backdrop-blur-md rounded-2xl border border-[#efc9b3] dark:border-[#43275c] p-5 shadow-xl shadow-slate-200/50 dark:shadow-none space-y-4"
               >
                 {/* Visual Header */}
-                <div className="flex items-center justify-between border-b border-[#E2E8F0] dark:border-[#25463b] pb-3">
+                <div className="flex items-center justify-between border-b border-[#efc9b3] dark:border-[#43275c] pb-3">
                   <div className="flex items-center gap-2">
-                    <div className="w-2.5 h-2.5 rounded-full bg-[#047857] animate-pulse" />
-                    <span className="text-xs font-bold text-[#111827] dark:text-[#F8FAFC]">
+                    <div className="w-2.5 h-2.5 rounded-full bg-[#d9381e] animate-pulse" />
+                    <span className="text-xs font-bold text-[#2a1020] dark:text-[#fff1ea]">
                       Smart Tools Panel
                     </span>
                   </div>
-                  <span className="text-[10px] font-medium px-2 py-0.5 rounded-full bg-[#ecfdf5] dark:bg-[#081b17] text-[#047857] dark:text-[#34d399] border border-[#d1fae5] dark:border-[#25463b]">
+                  <span className="text-[10px] font-medium px-2 py-0.5 rounded-full bg-[#fff4ec] dark:bg-[#150a1f] text-[#d9381e] dark:text-[#ff9a7a] border border-[#ffe6d6] dark:border-[#43275c]">
                     Live UI Preview
                   </span>
                 </div>
@@ -236,18 +236,18 @@ export const Home: React.FC = () => {
                   {/* Card 1: Percentage */}
                   <Link
                     to="/calculators/percentage-calculator"
-                    className="animate-float-1 block p-3 rounded-xl bg-white dark:bg-[#081b17] border border-[#E2E8F0] dark:border-[#25463b] shadow-xs hover:border-[#047857]/60 transition-colors group cursor-pointer"
+                    className="animate-float-1 block p-3 rounded-xl bg-white dark:bg-[#150a1f] border border-[#efc9b3] dark:border-[#43275c] shadow-xs hover:border-[#d9381e]/60 transition-colors group cursor-pointer"
                   >
                     <div className="flex items-center justify-between mb-2">
-                      <div className="w-7 h-7 rounded-md bg-[#ecfdf5] dark:bg-[#19382e] text-[#047857] dark:text-[#34d399] flex items-center justify-center">
+                      <div className="w-7 h-7 rounded-md bg-[#fff4ec] dark:bg-[#182234] text-[#d9381e] dark:text-[#ff9a7a] flex items-center justify-center">
                         <Percent className="w-3.5 h-3.5" />
                       </div>
-                      <span className="text-[10px] text-slate-400 group-hover:text-[#047857] transition-colors">→</span>
+                      <span className="text-[10px] text-slate-400 group-hover:text-[#d9381e] transition-colors">→</span>
                     </div>
-                    <p className="text-[11px] font-medium text-[#64748B] dark:text-[#94A3B8]">
+                    <p className="text-[11px] font-medium text-[#6a4558] dark:text-[#d0b4c4]">
                       Percentage
                     </p>
-                    <p className="text-lg font-extrabold text-[#111827] dark:text-[#F8FAFC] tracking-tight">
+                    <p className="text-lg font-extrabold text-[#2a1020] dark:text-[#fff1ea] tracking-tight">
                       75%
                     </p>
                   </Link>
@@ -255,18 +255,18 @@ export const Home: React.FC = () => {
                   {/* Card 2: CGPA */}
                   <Link
                     to="/calculators/cgpa-calculator"
-                    className="animate-float-2 block p-3 rounded-xl bg-white dark:bg-[#081b17] border border-[#E2E8F0] dark:border-[#25463b] shadow-xs hover:border-[#047857]/60 transition-colors group cursor-pointer"
+                    className="animate-float-2 block p-3 rounded-xl bg-white dark:bg-[#150a1f] border border-[#efc9b3] dark:border-[#43275c] shadow-xs hover:border-[#d9381e]/60 transition-colors group cursor-pointer"
                   >
                     <div className="flex items-center justify-between mb-2">
-                      <div className="w-7 h-7 rounded-md bg-[#ecfdf5] dark:bg-[#19382e] text-[#047857] dark:text-[#34d399] flex items-center justify-center">
+                      <div className="w-7 h-7 rounded-md bg-[#fff4ec] dark:bg-[#182234] text-[#d9381e] dark:text-[#ff9a7a] flex items-center justify-center">
                         <GraduationCap className="w-3.5 h-3.5" />
                       </div>
-                      <span className="text-[10px] text-slate-400 group-hover:text-[#047857] transition-colors">→</span>
+                      <span className="text-[10px] text-slate-400 group-hover:text-[#d9381e] transition-colors">→</span>
                     </div>
-                    <p className="text-[11px] font-medium text-[#64748B] dark:text-[#94A3B8]">
+                    <p className="text-[11px] font-medium text-[#6a4558] dark:text-[#d0b4c4]">
                       CGPA
                     </p>
-                    <p className="text-lg font-extrabold text-[#111827] dark:text-[#F8FAFC] tracking-tight">
+                    <p className="text-lg font-extrabold text-[#2a1020] dark:text-[#fff1ea] tracking-tight">
                       8.2
                     </p>
                   </Link>
@@ -274,18 +274,18 @@ export const Home: React.FC = () => {
                   {/* Card 3: Attendance */}
                   <Link
                     to="/calculators/attendance-calculator"
-                    className="animate-float-3 block p-3 rounded-xl bg-white dark:bg-[#081b17] border border-[#E2E8F0] dark:border-[#25463b] shadow-xs hover:border-[#047857]/60 transition-colors group cursor-pointer"
+                    className="animate-float-3 block p-3 rounded-xl bg-white dark:bg-[#150a1f] border border-[#efc9b3] dark:border-[#43275c] shadow-xs hover:border-[#d9381e]/60 transition-colors group cursor-pointer"
                   >
                     <div className="flex items-center justify-between mb-2">
-                      <div className="w-7 h-7 rounded-md bg-[#ecfdf5] dark:bg-[#19382e] text-[#047857] dark:text-[#34d399] flex items-center justify-center">
+                      <div className="w-7 h-7 rounded-md bg-[#fff4ec] dark:bg-[#182234] text-[#d9381e] dark:text-[#ff9a7a] flex items-center justify-center">
                         <CalendarCheck className="w-3.5 h-3.5" />
                       </div>
-                      <span className="text-[10px] text-slate-400 group-hover:text-[#047857] transition-colors">→</span>
+                      <span className="text-[10px] text-slate-400 group-hover:text-[#d9381e] transition-colors">→</span>
                     </div>
-                    <p className="text-[11px] font-medium text-[#64748B] dark:text-[#94A3B8]">
+                    <p className="text-[11px] font-medium text-[#6a4558] dark:text-[#d0b4c4]">
                       Attendance
                     </p>
-                    <p className="text-lg font-extrabold text-[#111827] dark:text-[#F8FAFC] tracking-tight">
+                    <p className="text-lg font-extrabold text-[#2a1020] dark:text-[#fff1ea] tracking-tight">
                       82%
                     </p>
                   </Link>
@@ -293,18 +293,18 @@ export const Home: React.FC = () => {
                   {/* Card 4: Resume */}
                   <Link
                     to="/resume-builder"
-                    className="animate-float-4 block p-3 rounded-xl bg-white dark:bg-[#081b17] border border-[#E2E8F0] dark:border-[#25463b] shadow-xs hover:border-[#047857]/60 transition-colors group cursor-pointer"
+                    className="animate-float-4 block p-3 rounded-xl bg-white dark:bg-[#150a1f] border border-[#efc9b3] dark:border-[#43275c] shadow-xs hover:border-[#d9381e]/60 transition-colors group cursor-pointer"
                   >
                     <div className="flex items-center justify-between mb-2">
-                      <div className="w-7 h-7 rounded-md bg-[#ecfdf5] dark:bg-[#19382e] text-[#047857] dark:text-[#34d399] flex items-center justify-center">
+                      <div className="w-7 h-7 rounded-md bg-[#fff4ec] dark:bg-[#182234] text-[#d9381e] dark:text-[#ff9a7a] flex items-center justify-center">
                         <FileText className="w-3.5 h-3.5" />
                       </div>
-                      <span className="text-[10px] text-slate-400 group-hover:text-[#047857] transition-colors">→</span>
+                      <span className="text-[10px] text-slate-400 group-hover:text-[#d9381e] transition-colors">→</span>
                     </div>
-                    <p className="text-[11px] font-medium text-[#64748B] dark:text-[#94A3B8]">
+                    <p className="text-[11px] font-medium text-[#6a4558] dark:text-[#d0b4c4]">
                       Resume
                     </p>
-                    <p className="text-lg font-extrabold text-[#047857] dark:text-[#34d399] tracking-tight flex items-center gap-1">
+                    <p className="text-lg font-extrabold text-[#d9381e] dark:text-[#ff9a7a] tracking-tight flex items-center gap-1">
                       Ready
                       <CheckCircle2 className="w-3.5 h-3.5 text-emerald-600 dark:text-emerald-400 inline" />
                     </p>
@@ -312,9 +312,9 @@ export const Home: React.FC = () => {
                 </div>
 
                 {/* Footer Note clarifying demo preview */}
-                <div className="pt-2 border-t border-[#E2E8F0]/70 dark:border-[#25463b]/70 flex items-center justify-between text-[10px] text-[#64748B] dark:text-[#94A3B8]">
+                <div className="pt-2 border-t border-[#efc9b3]/70 dark:border-[#43275c]/70 flex items-center justify-between text-[10px] text-[#6a4558] dark:text-[#d0b4c4]">
                   <span>Fast, browser-based utilities</span>
-                  <span className="text-[#047857] dark:text-[#34d399] font-medium">100% Private</span>
+                  <span className="text-[#d9381e] dark:text-[#ff9a7a] font-medium">100% Private</span>
                 </div>
               </div>
             </div>
@@ -325,13 +325,13 @@ export const Home: React.FC = () => {
       {/* ========================================================================= */}
       {/* 3. INTERACTIVE TOOL EXPLORER */}
       {/* ========================================================================= */}
-      <section className="py-10 bg-[#F6F9FC] dark:bg-[#081b17] border-b border-[#E2E8F0] dark:border-[#25463b] transition-colors">
+      <section className="py-10 bg-[#fff4ec] dark:bg-[#150a1f] border-b border-[#efc9b3] dark:border-[#43275c] transition-colors">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="mb-6 text-center sm:text-left">
-            <h2 className="text-lg sm:text-xl font-bold text-[#111827] dark:text-[#F8FAFC] tracking-tight">
+            <h2 className="text-lg sm:text-xl font-bold text-[#2a1020] dark:text-[#fff1ea] tracking-tight">
               What do you want to do?
             </h2>
-            <p className="text-xs sm:text-sm text-[#64748B] dark:text-[#94A3B8] mt-0.5">
+            <p className="text-xs sm:text-sm text-[#6a4558] dark:text-[#d0b4c4] mt-0.5">
               Jump directly to your task with quick one-click shortcuts.
             </p>
           </div>
@@ -340,20 +340,20 @@ export const Home: React.FC = () => {
             {/* Option 1: Calculate Marks */}
             <Link
               to="/calculators/percentage-calculator"
-              className="group p-4 sm:p-5 rounded-xl bg-white dark:bg-[#102a23] border border-[#E2E8F0] dark:border-[#25463b] hover:border-[#047857]/60 dark:hover:border-[#34d399]/60 hover:-translate-y-1 hover:shadow-md transition-all duration-200 flex flex-col justify-between"
+              className="group p-4 sm:p-5 rounded-xl bg-white dark:bg-[#20102f] border border-[#efc9b3] dark:border-[#43275c] hover:border-[#d9381e]/60 dark:hover:border-[#ff9a7a]/60 hover:-translate-y-1 hover:shadow-md transition-all duration-200 flex flex-col justify-between"
             >
               <div>
-                <div className="w-9 h-9 rounded-lg bg-[#ecfdf5] dark:bg-[#19382e] text-[#047857] dark:text-[#34d399] flex items-center justify-center mb-3 group-hover:scale-105 transition-transform">
+                <div className="w-9 h-9 rounded-lg bg-[#fff4ec] dark:bg-[#182234] text-[#d9381e] dark:text-[#ff9a7a] flex items-center justify-center mb-3 group-hover:scale-105 transition-transform">
                   <Percent className="w-4 h-4" />
                 </div>
-                <h3 className="text-sm font-bold text-[#111827] dark:text-[#F8FAFC] group-hover:text-[#047857] dark:group-hover:text-[#34d399] transition-colors">
+                <h3 className="text-sm font-bold text-[#2a1020] dark:text-[#fff1ea] group-hover:text-[#d9381e] dark:group-hover:text-[#ff9a7a] transition-colors">
                   Calculate Marks
                 </h3>
-                <p className="text-xs text-[#64748B] dark:text-[#94A3B8] mt-1 leading-relaxed">
+                <p className="text-xs text-[#6a4558] dark:text-[#d0b4c4] mt-1 leading-relaxed">
                   Percentage, ratios & exam score breakdown
                 </p>
               </div>
-              <div className="mt-4 pt-2 border-t border-[#E2E8F0]/70 dark:border-[#25463b]/70 flex items-center gap-1 text-xs font-semibold text-[#047857] dark:text-[#34d399]">
+              <div className="mt-4 pt-2 border-t border-[#efc9b3]/70 dark:border-[#43275c]/70 flex items-center gap-1 text-xs font-semibold text-[#d9381e] dark:text-[#ff9a7a]">
                 <span>Open tool</span>
                 <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform" />
               </div>
@@ -362,20 +362,20 @@ export const Home: React.FC = () => {
             {/* Option 2: Check Attendance */}
             <Link
               to="/calculators/attendance-calculator"
-              className="group p-4 sm:p-5 rounded-xl bg-white dark:bg-[#102a23] border border-[#E2E8F0] dark:border-[#25463b] hover:border-[#047857]/60 dark:hover:border-[#34d399]/60 hover:-translate-y-1 hover:shadow-md transition-all duration-200 flex flex-col justify-between"
+              className="group p-4 sm:p-5 rounded-xl bg-white dark:bg-[#20102f] border border-[#efc9b3] dark:border-[#43275c] hover:border-[#d9381e]/60 dark:hover:border-[#ff9a7a]/60 hover:-translate-y-1 hover:shadow-md transition-all duration-200 flex flex-col justify-between"
             >
               <div>
-                <div className="w-9 h-9 rounded-lg bg-[#ecfdf5] dark:bg-[#19382e] text-[#047857] dark:text-[#34d399] flex items-center justify-center mb-3 group-hover:scale-105 transition-transform">
+                <div className="w-9 h-9 rounded-lg bg-[#fff4ec] dark:bg-[#182234] text-[#d9381e] dark:text-[#ff9a7a] flex items-center justify-center mb-3 group-hover:scale-105 transition-transform">
                   <CalendarCheck className="w-4 h-4" />
                 </div>
-                <h3 className="text-sm font-bold text-[#111827] dark:text-[#F8FAFC] group-hover:text-[#047857] dark:group-hover:text-[#34d399] transition-colors">
+                <h3 className="text-sm font-bold text-[#2a1020] dark:text-[#fff1ea] group-hover:text-[#d9381e] dark:group-hover:text-[#ff9a7a] transition-colors">
                   Check Attendance
                 </h3>
-                <p className="text-xs text-[#64748B] dark:text-[#94A3B8] mt-1 leading-relaxed">
+                <p className="text-xs text-[#6a4558] dark:text-[#d0b4c4] mt-1 leading-relaxed">
                   Target attendance % & bunkable lecture count
                 </p>
               </div>
-              <div className="mt-4 pt-2 border-t border-[#E2E8F0]/70 dark:border-[#25463b]/70 flex items-center gap-1 text-xs font-semibold text-[#047857] dark:text-[#34d399]">
+              <div className="mt-4 pt-2 border-t border-[#efc9b3]/70 dark:border-[#43275c]/70 flex items-center gap-1 text-xs font-semibold text-[#d9381e] dark:text-[#ff9a7a]">
                 <span>Open tool</span>
                 <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform" />
               </div>
@@ -384,20 +384,20 @@ export const Home: React.FC = () => {
             {/* Option 3: Build Resume */}
             <Link
               to="/resume-builder"
-              className="group p-4 sm:p-5 rounded-xl bg-white dark:bg-[#102a23] border border-[#E2E8F0] dark:border-[#25463b] hover:border-[#047857]/60 dark:hover:border-[#34d399]/60 hover:-translate-y-1 hover:shadow-md transition-all duration-200 flex flex-col justify-between"
+              className="group p-4 sm:p-5 rounded-xl bg-white dark:bg-[#20102f] border border-[#efc9b3] dark:border-[#43275c] hover:border-[#d9381e]/60 dark:hover:border-[#ff9a7a]/60 hover:-translate-y-1 hover:shadow-md transition-all duration-200 flex flex-col justify-between"
             >
               <div>
-                <div className="w-9 h-9 rounded-lg bg-[#ecfdf5] dark:bg-[#19382e] text-[#047857] dark:text-[#34d399] flex items-center justify-center mb-3 group-hover:scale-105 transition-transform">
+                <div className="w-9 h-9 rounded-lg bg-[#fff4ec] dark:bg-[#182234] text-[#d9381e] dark:text-[#ff9a7a] flex items-center justify-center mb-3 group-hover:scale-105 transition-transform">
                   <FileText className="w-4 h-4" />
                 </div>
-                <h3 className="text-sm font-bold text-[#111827] dark:text-[#F8FAFC] group-hover:text-[#047857] dark:group-hover:text-[#34d399] transition-colors">
+                <h3 className="text-sm font-bold text-[#2a1020] dark:text-[#fff1ea] group-hover:text-[#d9381e] dark:group-hover:text-[#ff9a7a] transition-colors">
                   Build Resume
                 </h3>
-                <p className="text-xs text-[#64748B] dark:text-[#94A3B8] mt-1 leading-relaxed">
+                <p className="text-xs text-[#6a4558] dark:text-[#d0b4c4] mt-1 leading-relaxed">
                   ATS-friendly PDF resume created in browser
                 </p>
               </div>
-              <div className="mt-4 pt-2 border-t border-[#E2E8F0]/70 dark:border-[#25463b]/70 flex items-center gap-1 text-xs font-semibold text-[#047857] dark:text-[#34d399]">
+              <div className="mt-4 pt-2 border-t border-[#efc9b3]/70 dark:border-[#43275c]/70 flex items-center gap-1 text-xs font-semibold text-[#d9381e] dark:text-[#ff9a7a]">
                 <span>Open builder</span>
                 <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform" />
               </div>
@@ -406,20 +406,20 @@ export const Home: React.FC = () => {
             {/* Option 4: Convert Units */}
             <Link
               to="/calculators/unit-converter"
-              className="group p-4 sm:p-5 rounded-xl bg-white dark:bg-[#102a23] border border-[#E2E8F0] dark:border-[#25463b] hover:border-[#047857]/60 dark:hover:border-[#34d399]/60 hover:-translate-y-1 hover:shadow-md transition-all duration-200 flex flex-col justify-between"
+              className="group p-4 sm:p-5 rounded-xl bg-white dark:bg-[#20102f] border border-[#efc9b3] dark:border-[#43275c] hover:border-[#d9381e]/60 dark:hover:border-[#ff9a7a]/60 hover:-translate-y-1 hover:shadow-md transition-all duration-200 flex flex-col justify-between"
             >
               <div>
-                <div className="w-9 h-9 rounded-lg bg-[#ecfdf5] dark:bg-[#19382e] text-[#047857] dark:text-[#34d399] flex items-center justify-center mb-3 group-hover:scale-105 transition-transform">
+                <div className="w-9 h-9 rounded-lg bg-[#fff4ec] dark:bg-[#182234] text-[#d9381e] dark:text-[#ff9a7a] flex items-center justify-center mb-3 group-hover:scale-105 transition-transform">
                   <ArrowLeftRight className="w-4 h-4" />
                 </div>
-                <h3 className="text-sm font-bold text-[#111827] dark:text-[#F8FAFC] group-hover:text-[#047857] dark:group-hover:text-[#34d399] transition-colors">
+                <h3 className="text-sm font-bold text-[#2a1020] dark:text-[#fff1ea] group-hover:text-[#d9381e] dark:group-hover:text-[#ff9a7a] transition-colors">
                   Convert Units
                 </h3>
-                <p className="text-xs text-[#64748B] dark:text-[#94A3B8] mt-1 leading-relaxed">
+                <p className="text-xs text-[#6a4558] dark:text-[#d0b4c4] mt-1 leading-relaxed">
                   Metric & imperial length, weight, and temp
                 </p>
               </div>
-              <div className="mt-4 pt-2 border-t border-[#E2E8F0]/70 dark:border-[#25463b]/70 flex items-center gap-1 text-xs font-semibold text-[#047857] dark:text-[#34d399]">
+              <div className="mt-4 pt-2 border-t border-[#efc9b3]/70 dark:border-[#43275c]/70 flex items-center gap-1 text-xs font-semibold text-[#d9381e] dark:text-[#ff9a7a]">
                 <span>Open converter</span>
                 <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform" />
               </div>
@@ -431,9 +431,9 @@ export const Home: React.FC = () => {
       {/* ========================================================================= */}
       {/* 4. RESUME BUILDER — MAJOR FEATURE SECTION */}
       {/* ========================================================================= */}
-      <section className="py-14 bg-white dark:bg-[#081b17] border-b border-[#E2E8F0] dark:border-[#25463b] transition-colors">
+      <section className="py-14 bg-white dark:bg-[#150a1f] border-b border-[#efc9b3] dark:border-[#43275c] transition-colors">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="bg-[#F6F9FC] dark:bg-[#102a23] rounded-2xl border border-[#E2E8F0] dark:border-[#25463b] p-6 sm:p-10 transition-colors shadow-sm">
+          <div className="bg-[#fff4ec] dark:bg-[#20102f] rounded-2xl border border-[#efc9b3] dark:border-[#43275c] p-6 sm:p-10 transition-colors shadow-sm">
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
               {/* Left Side: Copy, Badges & CTAs */}
               <div className="lg:col-span-7 space-y-5">
@@ -445,11 +445,11 @@ export const Home: React.FC = () => {
                   <Badge variant="slate">Print / PDF</Badge>
                 </div>
 
-                <h2 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-[#111827] dark:text-[#F8FAFC] tracking-tight leading-snug">
+                <h2 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-[#2a1020] dark:text-[#fff1ea] tracking-tight leading-snug">
                   Build a Professional Resume in Minutes
                 </h2>
 
-                <p className="text-sm sm:text-base text-[#64748B] dark:text-[#94A3B8] leading-relaxed max-w-xl">
+                <p className="text-sm sm:text-base text-[#6a4558] dark:text-[#d0b4c4] leading-relaxed max-w-xl">
                   Create your resume with education, skills, projects and experience, then print or save it as PDF directly from your browser.
                 </p>
 
@@ -466,9 +466,9 @@ export const Home: React.FC = () => {
                   </Link>
                 </div>
 
-                <div className="pt-3 flex flex-wrap items-center gap-4 text-xs text-[#64748B] dark:text-[#94A3B8]">
+                <div className="pt-3 flex flex-wrap items-center gap-4 text-xs text-[#6a4558] dark:text-[#d0b4c4]">
                   <span className="flex items-center gap-1.5">
-                    <ShieldCheck className="w-3.5 h-3.5 text-[#047857] dark:text-[#34d399]" />
+                    <ShieldCheck className="w-3.5 h-3.5 text-[#d9381e] dark:text-[#ff9a7a]" />
                     100% Private (No server storage)
                   </span>
                   <span>•</span>
@@ -481,16 +481,16 @@ export const Home: React.FC = () => {
               {/* Right Side: Realistic Professional Resume Preview Mockup */}
               <div className="lg:col-span-5 flex justify-center relative">
                 {/* Subtle Blue Glow Behind Paper */}
-                <div className="absolute -inset-2 bg-gradient-to-r from-emerald-500/10 to-emerald-500/10 rounded-2xl blur-xl pointer-events-none" />
+                <div className="absolute -inset-2 bg-gradient-to-r from-orange-500/10 to-sky-500/10 rounded-2xl blur-xl pointer-events-none" />
 
-                <div className="relative w-full max-w-md bg-white text-slate-800 rounded-xl border border-[#E2E8F0] p-6 shadow-xl text-[11px] space-y-3.5 font-sans select-none dark:border-slate-700">
+                <div className="relative w-full max-w-md bg-white text-slate-800 rounded-xl border border-[#efc9b3] p-6 shadow-xl text-[11px] space-y-3.5 font-sans select-none dark:border-slate-700">
                   {/* Mockup Top Header */}
-                  <div className="border-b border-[#047857]/25 pb-3">
+                  <div className="border-b border-[#d9381e]/25 pb-3">
                     <div className="flex justify-between items-baseline">
                       <h3 className="font-extrabold text-sm text-slate-900 uppercase tracking-wide">
                         Alex Morgan
                       </h3>
-                      <span className="text-[10px] text-[#047857] font-bold">
+                      <span className="text-[10px] text-[#d9381e] font-bold">
                         Software Engineer
                       </span>
                     </div>
@@ -501,7 +501,7 @@ export const Home: React.FC = () => {
 
                   {/* Mockup Section: Education */}
                   <div>
-                    <h4 className="font-bold text-[10px] uppercase tracking-wider text-[#047857] mb-1">
+                    <h4 className="font-bold text-[10px] uppercase tracking-wider text-[#d9381e] mb-1">
                       Education
                     </h4>
                     <div className="flex justify-between font-semibold text-slate-800 text-[10.5px]">
@@ -515,7 +515,7 @@ export const Home: React.FC = () => {
 
                   {/* Mockup Section: Experience */}
                   <div>
-                    <h4 className="font-bold text-[10px] uppercase tracking-wider text-[#047857] mb-1">
+                    <h4 className="font-bold text-[10px] uppercase tracking-wider text-[#d9381e] mb-1">
                       Experience
                     </h4>
                     <div className="flex justify-between font-semibold text-slate-800 text-[10.5px]">
@@ -529,7 +529,7 @@ export const Home: React.FC = () => {
 
                   {/* Mockup Section: Skills */}
                   <div>
-                    <h4 className="font-bold text-[10px] uppercase tracking-wider text-[#047857] mb-1">
+                    <h4 className="font-bold text-[10px] uppercase tracking-wider text-[#d9381e] mb-1">
                       Skills
                     </h4>
                     <div className="flex flex-wrap gap-1.5">
@@ -553,13 +553,13 @@ export const Home: React.FC = () => {
       {/* ========================================================================= */}
       {/* 5. POPULAR TOOLS */}
       {/* ========================================================================= */}
-      <section className="py-12 bg-white dark:bg-[#081b17] border-b border-[#E2E8F0] dark:border-[#25463b] transition-colors">
+      <section className="py-12 bg-white dark:bg-[#150a1f] border-b border-[#efc9b3] dark:border-[#43275c] transition-colors">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="mb-8">
-            <h2 className="text-xl sm:text-2xl font-bold text-[#111827] dark:text-[#F8FAFC] tracking-tight">
+            <h2 className="text-xl sm:text-2xl font-bold text-[#2a1020] dark:text-[#fff1ea] tracking-tight">
               Popular Tools
             </h2>
-            <p className="text-xs sm:text-sm text-[#64748B] dark:text-[#94A3B8] mt-0.5">
+            <p className="text-xs sm:text-sm text-[#6a4558] dark:text-[#d0b4c4] mt-0.5">
               Quick access to the tools students use most.
             </p>
           </div>
@@ -576,14 +576,14 @@ export const Home: React.FC = () => {
       {/* ========================================================================= */}
       {/* 6. ALL CALCULATORS WITH CATEGORY FILTERS */}
       {/* ========================================================================= */}
-      <section className="py-14 bg-[#F6F9FC] dark:bg-[#081b17] border-b border-[#E2E8F0] dark:border-[#25463b] transition-colors">
+      <section className="py-14 bg-[#fff4ec] dark:bg-[#150a1f] border-b border-[#efc9b3] dark:border-[#43275c] transition-colors">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
             <div>
-              <h2 className="text-xl sm:text-2xl font-bold text-[#111827] dark:text-[#F8FAFC] tracking-tight">
+              <h2 className="text-xl sm:text-2xl font-bold text-[#2a1020] dark:text-[#fff1ea] tracking-tight">
                 Explore All Calculators
               </h2>
-              <p className="text-xs sm:text-sm text-[#64748B] dark:text-[#94A3B8] mt-0.5">
+              <p className="text-xs sm:text-sm text-[#6a4558] dark:text-[#d0b4c4] mt-0.5">
                 Simple tools for study, finance, health, math and everyday calculations.
               </p>
             </div>
@@ -596,8 +596,8 @@ export const Home: React.FC = () => {
                   onClick={() => setSelectedCategory(cat)}
                   className={`px-3.5 py-1.5 rounded-lg text-xs font-semibold transition-all shrink-0 ${
                     selectedCategory === cat
-                      ? 'bg-[#047857] text-white shadow-xs'
-                      : 'bg-white dark:bg-[#102a23] text-[#64748B] dark:text-[#94A3B8] hover:text-[#111827] dark:hover:text-white border border-[#E2E8F0] dark:border-[#25463b]'
+                      ? 'bg-[#d9381e] text-white shadow-xs'
+                      : 'bg-white dark:bg-[#20102f] text-[#6a4558] dark:text-[#d0b4c4] hover:text-[#2a1020] dark:hover:text-white border border-[#efc9b3] dark:border-[#43275c]'
                   }`}
                 >
                   {cat}
@@ -614,12 +614,12 @@ export const Home: React.FC = () => {
               ))}
             </div>
           ) : (
-            <div className="py-16 text-center bg-white dark:bg-[#102a23] rounded-xl border border-[#E2E8F0] dark:border-[#25463b]">
-              <Search className="w-8 h-8 text-[#64748B] mx-auto mb-2" />
-              <h3 className="text-sm font-semibold text-[#111827] dark:text-white">
+            <div className="py-16 text-center bg-white dark:bg-[#20102f] rounded-xl border border-[#efc9b3] dark:border-[#43275c]">
+              <Search className="w-8 h-8 text-[#6a4558] mx-auto mb-2" />
+              <h3 className="text-sm font-semibold text-[#2a1020] dark:text-white">
                 No calculators found
               </h3>
-              <p className="text-xs text-[#64748B] dark:text-[#94A3B8] mt-1 max-w-xs mx-auto">
+              <p className="text-xs text-[#6a4558] dark:text-[#d0b4c4] mt-1 max-w-xs mx-auto">
                 No tool matched "${searchQuery}". Try a different search term or category.
               </p>
               <Button
@@ -641,18 +641,18 @@ export const Home: React.FC = () => {
       {/* ========================================================================= */}
       {/* 7. CAREER TOOLS */}
       {/* ========================================================================= */}
-      <section className="py-10 bg-white dark:bg-[#081b17] border-b border-[#E2E8F0] dark:border-[#25463b] transition-colors">
+      <section className="py-10 bg-white dark:bg-[#150a1f] border-b border-[#efc9b3] dark:border-[#43275c] transition-colors">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="bg-[#F6F9FC] dark:bg-[#102a23] rounded-2xl p-6 sm:p-8 border border-[#E2E8F0] dark:border-[#25463b] flex flex-col md:flex-row items-start md:items-center justify-between gap-6 shadow-xs">
+          <div className="bg-[#fff4ec] dark:bg-[#20102f] rounded-2xl p-6 sm:p-8 border border-[#efc9b3] dark:border-[#43275c] flex flex-col md:flex-row items-start md:items-center justify-between gap-6 shadow-xs">
             <div className="space-y-1 max-w-2xl">
-              <div className="inline-flex items-center gap-1.5 text-xs font-bold text-[#047857] dark:text-[#34d399] mb-1">
+              <div className="inline-flex items-center gap-1.5 text-xs font-bold text-[#d9381e] dark:text-[#ff9a7a] mb-1">
                 <Briefcase className="w-4 h-4" />
                 <span>CAREER PORTAL & RESUME UTILITIES</span>
               </div>
-              <h3 className="text-lg sm:text-xl font-bold text-[#111827] dark:text-[#F8FAFC]">
+              <h3 className="text-lg sm:text-xl font-bold text-[#2a1020] dark:text-[#fff1ea]">
                 Career Tools
               </h3>
-              <p className="text-xs sm:text-sm text-[#64748B] dark:text-[#94A3B8] leading-relaxed">
+              <p className="text-xs sm:text-sm text-[#6a4558] dark:text-[#d0b4c4] leading-relaxed">
                 Looking to apply for jobs or internships? Build a clean, ATS-ready resume and prepare with private, browser-first tools.
               </p>
             </div>
@@ -671,66 +671,66 @@ export const Home: React.FC = () => {
       {/* ========================================================================= */}
       {/* 8. WHY USE STUDYTOOLS HUB */}
       {/* ========================================================================= */}
-      <section className="py-14 bg-[#F6F9FC] dark:bg-[#081b17] border-b border-[#E2E8F0] dark:border-[#25463b] transition-colors">
+      <section className="py-14 bg-[#fff4ec] dark:bg-[#150a1f] border-b border-[#efc9b3] dark:border-[#43275c] transition-colors">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="mb-8 text-center sm:text-left">
-            <h2 className="text-xl sm:text-2xl font-bold text-[#111827] dark:text-[#F8FAFC] tracking-tight">
+            <h2 className="text-xl sm:text-2xl font-bold text-[#2a1020] dark:text-[#fff1ea] tracking-tight">
               Why Use StudyTools Hub?
             </h2>
-            <p className="text-xs sm:text-sm text-[#64748B] dark:text-[#94A3B8] mt-0.5">
+            <p className="text-xs sm:text-sm text-[#6a4558] dark:text-[#d0b4c4] mt-0.5">
               Built to make academic and career tasks simple, fast, and accessible.
             </p>
           </div>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
             {/* Block 1: Fast & Simple */}
-            <div className="bg-white dark:bg-[#102a23] p-5 rounded-xl border border-[#E2E8F0] dark:border-[#25463b] shadow-xs hover:-translate-y-1 transition-transform">
-              <div className="w-8 h-8 rounded-lg bg-[#ecfdf5] dark:bg-[#19382e] text-[#047857] dark:text-[#34d399] flex items-center justify-center mb-3">
+            <div className="bg-white dark:bg-[#20102f] p-5 rounded-xl border border-[#efc9b3] dark:border-[#43275c] shadow-xs hover:-translate-y-1 transition-transform">
+              <div className="w-8 h-8 rounded-lg bg-[#fff4ec] dark:bg-[#182234] text-[#d9381e] dark:text-[#ff9a7a] flex items-center justify-center mb-3">
                 <Zap className="w-4 h-4" />
               </div>
-              <h3 className="text-sm font-bold text-[#111827] dark:text-[#F8FAFC] mb-1">
+              <h3 className="text-sm font-bold text-[#2a1020] dark:text-[#fff1ea] mb-1">
                 Fast & Simple
               </h3>
-              <p className="text-xs text-[#64748B] dark:text-[#94A3B8] leading-relaxed">
+              <p className="text-xs text-[#6a4558] dark:text-[#d0b4c4] leading-relaxed">
                 Get results without complicated steps.
               </p>
             </div>
 
             {/* Block 2: Privacy-Friendly */}
-            <div className="bg-white dark:bg-[#102a23] p-5 rounded-xl border border-[#E2E8F0] dark:border-[#25463b] shadow-xs hover:-translate-y-1 transition-transform">
-              <div className="w-8 h-8 rounded-lg bg-[#ecfdf5] dark:bg-[#19382e] text-[#047857] dark:text-[#34d399] flex items-center justify-center mb-3">
+            <div className="bg-white dark:bg-[#20102f] p-5 rounded-xl border border-[#efc9b3] dark:border-[#43275c] shadow-xs hover:-translate-y-1 transition-transform">
+              <div className="w-8 h-8 rounded-lg bg-[#fff4ec] dark:bg-[#182234] text-[#d9381e] dark:text-[#ff9a7a] flex items-center justify-center mb-3">
                 <Lock className="w-4 h-4" />
               </div>
-              <h3 className="text-sm font-bold text-[#111827] dark:text-[#F8FAFC] mb-1">
+              <h3 className="text-sm font-bold text-[#2a1020] dark:text-[#fff1ea] mb-1">
                 Privacy-Friendly
               </h3>
-              <p className="text-xs text-[#64748B] dark:text-[#94A3B8] leading-relaxed">
+              <p className="text-xs text-[#6a4558] dark:text-[#d0b4c4] leading-relaxed">
                 Calculator inputs are processed locally in your browser where applicable.
               </p>
             </div>
 
             {/* Block 3: Free Core Tools */}
-            <div className="bg-white dark:bg-[#102a23] p-5 rounded-xl border border-[#E2E8F0] dark:border-[#25463b] shadow-xs hover:-translate-y-1 transition-transform">
-              <div className="w-8 h-8 rounded-lg bg-[#ecfdf5] dark:bg-[#19382e] text-[#047857] dark:text-[#34d399] flex items-center justify-center mb-3">
+            <div className="bg-white dark:bg-[#20102f] p-5 rounded-xl border border-[#efc9b3] dark:border-[#43275c] shadow-xs hover:-translate-y-1 transition-transform">
+              <div className="w-8 h-8 rounded-lg bg-[#fff4ec] dark:bg-[#182234] text-[#d9381e] dark:text-[#ff9a7a] flex items-center justify-center mb-3">
                 <Sparkles className="w-4 h-4" />
               </div>
-              <h3 className="text-sm font-bold text-[#111827] dark:text-[#F8FAFC] mb-1">
+              <h3 className="text-sm font-bold text-[#2a1020] dark:text-[#fff1ea] mb-1">
                 Free Core Tools
               </h3>
-              <p className="text-xs text-[#64748B] dark:text-[#94A3B8] leading-relaxed">
+              <p className="text-xs text-[#6a4558] dark:text-[#d0b4c4] leading-relaxed">
                 Use the core calculators without creating an account.
               </p>
             </div>
 
             {/* Block 4: Works Everywhere */}
-            <div className="bg-white dark:bg-[#102a23] p-5 rounded-xl border border-[#E2E8F0] dark:border-[#25463b] shadow-xs hover:-translate-y-1 transition-transform">
-              <div className="w-8 h-8 rounded-lg bg-[#ecfdf5] dark:bg-[#19382e] text-[#047857] dark:text-[#34d399] flex items-center justify-center mb-3">
+            <div className="bg-white dark:bg-[#20102f] p-5 rounded-xl border border-[#efc9b3] dark:border-[#43275c] shadow-xs hover:-translate-y-1 transition-transform">
+              <div className="w-8 h-8 rounded-lg bg-[#fff4ec] dark:bg-[#182234] text-[#d9381e] dark:text-[#ff9a7a] flex items-center justify-center mb-3">
                 <Smartphone className="w-4 h-4" />
               </div>
-              <h3 className="text-sm font-bold text-[#111827] dark:text-[#F8FAFC] mb-1">
+              <h3 className="text-sm font-bold text-[#2a1020] dark:text-[#fff1ea] mb-1">
                 Works Everywhere
               </h3>
-              <p className="text-xs text-[#64748B] dark:text-[#94A3B8] leading-relaxed">
+              <p className="text-xs text-[#6a4558] dark:text-[#d0b4c4] leading-relaxed">
                 Designed for desktop, tablet and mobile.
               </p>
             </div>
@@ -741,14 +741,14 @@ export const Home: React.FC = () => {
       {/* ========================================================================= */}
       {/* 9. FAQ ACCORDION SECTION */}
       {/* ========================================================================= */}
-      <section className="py-14 bg-white dark:bg-[#081b17] transition-colors">
+      <section className="py-14 bg-white dark:bg-[#150a1f] transition-colors">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="bg-[#F6F9FC] dark:bg-[#102a23] rounded-2xl p-6 sm:p-8 border border-[#E2E8F0] dark:border-[#25463b] shadow-xs">
+          <div className="bg-[#fff4ec] dark:bg-[#20102f] rounded-2xl p-6 sm:p-8 border border-[#efc9b3] dark:border-[#43275c] shadow-xs">
             <div className="flex items-center gap-2.5 mb-6">
-              <div className="w-7 h-7 rounded-lg bg-[#ecfdf5] dark:bg-[#19382e] text-[#047857] dark:text-[#34d399] flex items-center justify-center">
+              <div className="w-7 h-7 rounded-lg bg-[#fff4ec] dark:bg-[#182234] text-[#d9381e] dark:text-[#ff9a7a] flex items-center justify-center">
                 <HelpCircle className="w-4 h-4" />
               </div>
-              <h2 className="text-lg sm:text-xl font-bold text-[#111827] dark:text-[#F8FAFC]">
+              <h2 className="text-lg sm:text-xl font-bold text-[#2a1020] dark:text-[#fff1ea]">
                 Frequently Asked Questions
               </h2>
             </div>
@@ -759,22 +759,22 @@ export const Home: React.FC = () => {
                 return (
                   <div
                     key={index}
-                    className="border border-[#E2E8F0] dark:border-[#25463b] bg-white dark:bg-[#081b17] rounded-xl overflow-hidden transition-all duration-200"
+                    className="border border-[#efc9b3] dark:border-[#43275c] bg-white dark:bg-[#150a1f] rounded-xl overflow-hidden transition-all duration-200"
                   >
                     <button
                       onClick={() => setFaqOpen(isOpen ? null : index)}
-                      className="w-full px-5 py-4 text-left flex items-center justify-between text-xs sm:text-sm font-semibold text-[#111827] dark:text-[#F8FAFC] hover:text-[#047857] dark:hover:text-[#34d399] transition-colors"
+                      className="w-full px-5 py-4 text-left flex items-center justify-between text-xs sm:text-sm font-semibold text-[#2a1020] dark:text-[#fff1ea] hover:text-[#d9381e] dark:hover:text-[#ff9a7a] transition-colors"
                     >
                       <span>{faq.question}</span>
                       <ChevronDown
-                        className={`w-4 h-4 text-[#64748B] transition-transform duration-200 shrink-0 ml-3 ${
-                          isOpen ? 'rotate-180 text-[#047857] dark:text-[#34d399]' : ''
+                        className={`w-4 h-4 text-[#6a4558] transition-transform duration-200 shrink-0 ml-3 ${
+                          isOpen ? 'rotate-180 text-[#d9381e] dark:text-[#ff9a7a]' : ''
                         }`}
                       />
                     </button>
 
                     {isOpen && (
-                      <div className="px-5 pb-4 text-xs sm:text-sm text-[#64748B] dark:text-[#94A3B8] leading-relaxed border-t border-[#E2E8F0]/80 dark:border-[#25463b]/80 pt-3">
+                      <div className="px-5 pb-4 text-xs sm:text-sm text-[#6a4558] dark:text-[#d0b4c4] leading-relaxed border-t border-[#efc9b3]/80 dark:border-[#43275c]/80 pt-3">
                         {faq.answer}
                       </div>
                     )}

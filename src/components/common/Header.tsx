@@ -41,18 +41,18 @@ export const Header: React.FC = () => {
       <header
         className={`sticky top-0 z-40 w-full border-b transition-all duration-200 ${
           isScrolled
-            ? 'bg-white/95 dark:bg-[#081b17]/95 backdrop-blur-md shadow-sm border-[#E2E8F0] dark:border-[#25463b] py-1.5'
-            : 'bg-white dark:bg-[#081b17] border-[#E2E8F0] dark:border-[#25463b] py-2.5'
+            ? 'bg-white/95 dark:bg-[#150a1f]/95 backdrop-blur-md shadow-sm border-[#efc9b3] dark:border-[#43275c] py-1.5'
+            : 'bg-white dark:bg-[#150a1f] border-[#efc9b3] dark:border-[#43275c] py-2.5'
         }`}
       >
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between gap-4">
           {/* LEFT: Brand Logo */}
           <Link to="/" className="flex items-center gap-2.5 group shrink-0">
-            <div className="w-8 h-8 rounded-lg bg-[#047857] text-white flex items-center justify-center shadow-sm group-hover:bg-[#065f46] transition-colors">
+            <div className="w-8 h-8 rounded-lg bg-[#d9381e] text-white flex items-center justify-center shadow-sm group-hover:bg-[#b92c14] transition-colors">
               <Calculator className="w-4 h-4" />
             </div>
-            <span className="text-base font-bold text-[#111827] dark:text-[#F8FAFC] tracking-tight">
-              StudyTools<span className="text-[#047857] dark:text-[#34d399]"> Hub</span>
+            <span className="text-base font-bold text-[#2a1020] dark:text-[#fff1ea] tracking-tight">
+              StudyTools<span className="text-[#d9381e] dark:text-[#ff9a7a]"> Hub</span>
             </span>
           </Link>
 
@@ -66,8 +66,8 @@ export const Header: React.FC = () => {
                   to={link.href}
                   className={`text-sm transition-colors py-1 ${
                     active
-                      ? 'text-[#047857] dark:text-[#34d399] font-semibold'
-                      : 'text-[#64748B] dark:text-[#94A3B8] hover:text-[#111827] dark:hover:text-[#F8FAFC] font-medium'
+                      ? 'text-[#d9381e] dark:text-[#ff9a7a] font-semibold'
+                      : 'text-[#6a4558] dark:text-[#d0b4c4] hover:text-[#2a1020] dark:hover:text-[#fff1ea] font-medium'
                   }`}
                 >
                   {link.name}
@@ -82,12 +82,12 @@ export const Header: React.FC = () => {
             <button
               onClick={() => setSearchModalOpen(true)}
               type="button"
-              className="flex items-center gap-2.5 px-3 py-1.5 text-xs text-[#64748B] dark:text-[#94A3B8] bg-[#F6F9FC] dark:bg-[#102a23] hover:bg-slate-200/70 dark:hover:bg-[#19382e] rounded-lg transition-colors border border-[#E2E8F0] dark:border-[#25463b] group"
+              className="flex items-center gap-2.5 px-3 py-1.5 text-xs text-[#6a4558] dark:text-[#d0b4c4] bg-[#fff4ec] dark:bg-[#20102f] hover:bg-slate-200/70 dark:hover:bg-[#182234] rounded-lg transition-colors border border-[#efc9b3] dark:border-[#43275c] group"
               aria-label="Search Calculators and Tools"
             >
-              <Search className="w-3.5 h-3.5 text-[#64748B] dark:text-[#94A3B8] group-hover:text-[#047857] dark:group-hover:text-[#34d399] transition-colors" />
+              <Search className="w-3.5 h-3.5 text-[#6a4558] dark:text-[#d0b4c4] group-hover:text-[#d9381e] dark:group-hover:text-[#ff9a7a] transition-colors" />
               <span className="hidden sm:inline">Search...</span>
-              <kbd className="hidden sm:inline-flex items-center px-1.5 py-0.5 text-[10px] font-medium text-slate-500 dark:text-slate-400 bg-white dark:bg-[#081b17] rounded border border-slate-200 dark:border-slate-700 shadow-2xs">
+              <kbd className="hidden sm:inline-flex items-center px-1.5 py-0.5 text-[10px] font-medium text-slate-500 dark:text-slate-400 bg-white dark:bg-[#150a1f] rounded border border-slate-200 dark:border-slate-700 shadow-2xs">
                 Ctrl K
               </kbd>
             </button>
@@ -106,17 +106,17 @@ export const Header: React.FC = () => {
             <button
               onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
               type="button"
-              className="md:hidden p-1.5 rounded-lg text-[#64748B] dark:text-[#94A3B8] hover:bg-[#F6F9FC] dark:hover:bg-[#111827] transition-colors border border-transparent hover:border-[#E2E8F0] dark:hover:border-[#25463b]"
+              className="md:hidden p-1.5 rounded-lg text-[#6a4558] dark:text-[#d0b4c4] hover:bg-[#fff4ec] dark:hover:bg-[#20102f] transition-colors border border-transparent hover:border-[#efc9b3] dark:hover:border-[#43275c]"
               aria-label="Toggle menu"
             >
-              {mobileMenuOpen ? <X className="w-5 h-5 text-[#111827] dark:text-[#F8FAFC]" /> : <Menu className="w-5 h-5 text-[#111827] dark:text-[#F8FAFC]" />}
+              {mobileMenuOpen ? <X className="w-5 h-5 text-[#2a1020] dark:text-[#fff1ea]" /> : <Menu className="w-5 h-5 text-[#2a1020] dark:text-[#fff1ea]" />}
             </button>
           </div>
         </div>
 
         {/* Mobile Navigation Drawer */}
         {mobileMenuOpen && (
-          <div className="md:hidden border-t border-[#E2E8F0] dark:border-[#25463b] bg-white dark:bg-[#081b17] px-4 pt-3 pb-5 space-y-1.5 animate-in slide-in-from-top-1 mt-1.5">
+          <div className="md:hidden border-t border-[#efc9b3] dark:border-[#43275c] bg-white dark:bg-[#150a1f] px-4 pt-3 pb-5 space-y-1.5 animate-in slide-in-from-top-1 mt-1.5">
             {SITE_CONFIG.navLinks.map((link) => (
               <Link
                 key={link.href}
@@ -124,8 +124,8 @@ export const Header: React.FC = () => {
                 onClick={() => setMobileMenuOpen(false)}
                 className={`block px-3.5 py-2.5 rounded-lg text-sm transition-colors ${
                   isActive(link.href)
-                    ? 'text-[#047857] dark:text-[#34d399] bg-[#ecfdf5] dark:bg-[#102a23] font-semibold'
-                    : 'text-[#111827] dark:text-[#F8FAFC] hover:bg-[#F6F9FC] dark:hover:bg-[#111827]'
+                    ? 'text-[#d9381e] dark:text-[#ff9a7a] bg-[#fff4ec] dark:bg-[#20102f] font-semibold'
+                    : 'text-[#2a1020] dark:text-[#fff1ea] hover:bg-[#fff4ec] dark:hover:bg-[#20102f]'
                 }`}
               >
                 {link.name}

@@ -156,10 +156,10 @@ export const AttendanceCalculatorPage: React.FC = () => {
             <div className="mt-8 p-6 rounded-xl bg-[#F7F8F6] dark:bg-[#111514] border border-[#E5E8E5] dark:border-[#2A3430]">
               <div className="grid grid-cols-1 md:grid-cols-2 gap-6 items-center">
                 <div>
-                  <span className="text-xs font-semibold uppercase tracking-wider text-[#047857] dark:text-[#10b981]">
+                  <span className="text-xs font-semibold uppercase tracking-wider text-[#d9381e] dark:text-[#ff6b4a]">
                     Current Attendance
                   </span>
-                  <div className="text-4xl sm:text-5xl font-bold text-[#047857] dark:text-[#10b981] mt-1">
+                  <div className="text-4xl sm:text-5xl font-bold text-[#d9381e] dark:text-[#ff6b4a] mt-1">
                     {result.data.formattedCurrentPercentage}
                   </div>
                   <p className="text-sm text-[#626966] dark:text-[#A2ABA6] mt-1">
@@ -170,12 +170,12 @@ export const AttendanceCalculatorPage: React.FC = () => {
                 <div
                   className={`p-4 rounded-lg border flex items-start gap-3.5 ${
                     result.data.status === 'above' || result.data.status === 'exact'
-                      ? 'bg-[#ecfdf5] dark:bg-[#172554] border-[#d1fae5] dark:border-[#022c22] text-[#047857] dark:text-[#10b981]'
+                      ? 'bg-[#fff4ec] dark:bg-[#172554] border-[#ffe6d6] dark:border-[#1E3A8A] text-[#d9381e] dark:text-[#ff6b4a]'
                       : 'bg-amber-50 dark:bg-amber-950/40 border-amber-200 dark:border-amber-800 text-amber-900 dark:text-amber-200'
                   }`}
                 >
                   {result.data.status === 'above' || result.data.status === 'exact' ? (
-                    <CheckCircle2 className="w-5 h-5 text-[#047857] dark:text-[#10b981] shrink-0 mt-0.5" />
+                    <CheckCircle2 className="w-5 h-5 text-[#d9381e] dark:text-[#ff6b4a] shrink-0 mt-0.5" />
                   ) : (
                     <AlertCircle className="w-5 h-5 text-amber-600 dark:text-amber-400 shrink-0 mt-0.5" />
                   )}
@@ -201,7 +201,7 @@ export const AttendanceCalculatorPage: React.FC = () => {
             <h2 className="text-xl font-bold text-[#171A19] dark:text-[#EAEFEA] mb-3">
               Attendance Calculation Formula
             </h2>
-            <div className="p-3.5 rounded-lg bg-[#F7F8F6] dark:bg-[#111514] font-mono text-sm text-[#047857] dark:text-[#10b981] border border-[#E5E8E5] dark:border-[#2A3430] mb-3">
+            <div className="p-3.5 rounded-lg bg-[#F7F8F6] dark:bg-[#111514] font-mono text-sm text-[#d9381e] dark:text-[#ff6b4a] border border-[#E5E8E5] dark:border-[#2A3430] mb-3">
               {content.formula}
             </div>
             <p className="text-sm text-[#626966] dark:text-[#A2ABA6] leading-relaxed">

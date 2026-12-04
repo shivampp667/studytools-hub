@@ -22,13 +22,13 @@ export const StudentTools: React.FC = () => {
         <Breadcrumbs items={[{ label: 'Student Tools' }]} />
 
         <div className="mb-10 text-center max-w-2xl mx-auto">
-          <div className="p-3 rounded-xl bg-[#ecfdf5] dark:bg-[#19382e] text-[#047857] dark:text-[#34d399] w-fit mx-auto mb-4 border border-[#d1fae5] dark:border-[#25463b]">
+          <div className="p-3 rounded-xl bg-[#fff4ec] dark:bg-[#182234] text-[#d9381e] dark:text-[#ff9a7a] w-fit mx-auto mb-4 border border-[#ffe6d6] dark:border-[#43275c]">
             <GraduationCap className="w-7 h-7" />
           </div>
-          <h1 className="text-3xl sm:text-4xl font-extrabold text-[#111827] dark:text-[#F8FAFC] tracking-tight mb-3">
+          <h1 className="text-3xl sm:text-4xl font-extrabold text-[#2a1020] dark:text-[#fff1ea] tracking-tight mb-3">
             Academic & Student Tools
           </h1>
-          <p className="text-base text-[#64748B] dark:text-[#94A3B8] leading-relaxed">
+          <p className="text-base text-[#6a4558] dark:text-[#d0b4c4] leading-relaxed">
             Essential online calculators designed specifically for students, school applicants, and university academics to evaluate test scores, semester grades, and attendance goals.
           </p>
         </div>

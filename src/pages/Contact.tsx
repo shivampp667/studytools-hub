@@ -29,32 +29,32 @@ export const Contact: React.FC = () => {
         <Breadcrumbs items={[{ label: 'Contact Us' }]} />
 
         <div className="mb-8">
-          <h1 className="text-3xl sm:text-4xl font-extrabold text-[#111827] dark:text-[#F8FAFC] tracking-tight mb-3">
+          <h1 className="text-3xl sm:text-4xl font-extrabold text-[#2a1020] dark:text-[#fff1ea] tracking-tight mb-3">
             Contact Us
           </h1>
-          <p className="text-[#64748B] dark:text-[#94A3B8] text-sm leading-relaxed">
+          <p className="text-[#6a4558] dark:text-[#d0b4c4] text-sm leading-relaxed">
             Have a question, feedback, or suggestion for a new calculator tool? Send us a message below.
           </p>
         </div>
 
         {/* Backend Status Disclaimer */}
-        <div className="mb-8 p-4 rounded-xl bg-[#F6F9FC] dark:bg-[#102a23] border border-[#E2E8F0] dark:border-[#25463b] text-[#64748B] dark:text-[#94A3B8] text-xs sm:text-sm flex items-start gap-3 shadow-xs">
-          <Info className="w-5 h-5 text-[#047857] dark:text-[#34d399] shrink-0 mt-0.5" />
+        <div className="mb-8 p-4 rounded-xl bg-[#fff4ec] dark:bg-[#20102f] border border-[#efc9b3] dark:border-[#43275c] text-[#6a4558] dark:text-[#d0b4c4] text-xs sm:text-sm flex items-start gap-3 shadow-xs">
+          <Info className="w-5 h-5 text-[#d9381e] dark:text-[#ff9a7a] shrink-0 mt-0.5" />
           <div>
-            <span className="font-semibold text-[#111827] dark:text-[#F8FAFC]">Backend Status Note:</span> This interface displays the production contact UI. Because StudyTools Hub runs purely client-side without an external mail server, form submissions operate in demo mode until an active email backend (e.g. Formspree or EmailJS) is configured in production deployment.
+            <span className="font-semibold text-[#2a1020] dark:text-[#fff1ea]">Backend Status Note:</span> This interface displays the production contact UI. Because StudyTools Hub runs purely client-side without an external mail server, form submissions operate in demo mode until an active email backend (e.g. Formspree or EmailJS) is configured in production deployment.
           </div>
         </div>
 
-        <div className="bg-white dark:bg-[#102a23] rounded-xl p-6 sm:p-8 border border-[#E2E8F0] dark:border-[#25463b] shadow-xs">
+        <div className="bg-white dark:bg-[#20102f] rounded-xl p-6 sm:p-8 border border-[#efc9b3] dark:border-[#43275c] shadow-xs">
           {submitted ? (
             <div className="py-10 text-center space-y-3">
-              <div className="p-3 rounded-full bg-[#ecfdf5] dark:bg-[#19382e] text-[#047857] dark:text-[#34d399] w-fit mx-auto">
+              <div className="p-3 rounded-full bg-[#fff4ec] dark:bg-[#182234] text-[#d9381e] dark:text-[#ff9a7a] w-fit mx-auto">
                 <CheckCircle2 className="w-8 h-8" />
               </div>
-              <h2 className="text-xl font-bold text-[#111827] dark:text-[#F8FAFC]">
+              <h2 className="text-xl font-bold text-[#2a1020] dark:text-[#fff1ea]">
                 Message Preview Recorded
               </h2>
-              <p className="text-sm text-[#64748B] dark:text-[#94A3B8] max-w-md mx-auto">
+              <p className="text-sm text-[#6a4558] dark:text-[#d0b4c4] max-w-md mx-auto">
                 Thank you for testing the contact form! In a live production environment, your note will be dispatched to site administration.
               </p>
               <Button
@@ -109,7 +109,7 @@ export const Contact: React.FC = () => {
                   placeholder="Write your message or inquiry here..."
                   value={message}
                   onChange={(e) => setMessage(e.target.value)}
-                  className="w-full rounded-lg border border-[#E5E8E5] dark:border-[#2A3430] bg-white dark:bg-[#181E1C] p-3.5 text-sm text-[#171A19] dark:text-[#EAEFEA] placeholder-[#8C9490] focus:outline-none focus:ring-1 focus:ring-[#047857] dark:focus:ring-[#10b981] focus:border-[#047857] dark:focus:border-[#10b981] transition-colors"
+                  className="w-full rounded-lg border border-[#E5E8E5] dark:border-[#2A3430] bg-white dark:bg-[#181E1C] p-3.5 text-sm text-[#171A19] dark:text-[#EAEFEA] placeholder-[#8C9490] focus:outline-none focus:ring-1 focus:ring-[#d9381e] dark:focus:ring-[#ff6b4a] focus:border-[#d9381e] dark:focus:border-[#ff6b4a] transition-colors"
                 />
               </div>
 

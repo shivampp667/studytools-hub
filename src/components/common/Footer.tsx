@@ -5,20 +5,20 @@ import { SITE_CONFIG } from '../../config/site';
 
 export const Footer: React.FC = () => {
   return (
-    <footer className="w-full border-t border-[#1E293B] bg-[#0F172A] text-[#94A3B8] transition-colors mt-auto">
+    <footer className="w-full border-t border-[#2b1740] bg-[#2a1020] text-[#d0b4c4] transition-colors mt-auto">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
         <div className="grid grid-cols-2 md:grid-cols-5 gap-8">
           {/* Col 1: Brand Info */}
           <div className="col-span-2 md:col-span-1 space-y-3">
             <Link to="/" className="flex items-center gap-2.5 group">
-              <div className="w-7 h-7 rounded-lg bg-[#047857] text-white flex items-center justify-center group-hover:bg-[#065f46] transition-colors">
+              <div className="w-7 h-7 rounded-lg bg-[#d9381e] text-white flex items-center justify-center group-hover:bg-[#b92c14] transition-colors">
                 <Calculator className="w-4 h-4" />
               </div>
               <span className="text-base font-bold text-white tracking-tight">
-                StudyTools<span className="text-[#14b8a6]"> Hub</span>
+                StudyTools<span className="text-[#ffc857]"> Hub</span>
               </span>
             </Link>
-            <p className="text-xs leading-relaxed text-[#94A3B8]">
+            <p className="text-xs leading-relaxed text-[#d0b4c4]">
               Free online tools for students, job seekers, and everyday calculations. Simple, fast, and 100% private.
             </p>
           </div>
@@ -50,7 +50,7 @@ export const Footer: React.FC = () => {
                 </Link>
               </li>
               <li>
-                <Link to="/calculators" className="text-[#14b8a6] hover:text-[#34d399] font-medium transition-colors">
+                <Link to="/calculators" className="text-[#ffc857] hover:text-[#ff9a7a] font-medium transition-colors">
                   All Calculators →
                 </Link>
               </li>
@@ -64,7 +64,7 @@ export const Footer: React.FC = () => {
             </h3>
             <ul className="space-y-2 text-xs">
               <li>
-                <Link to="/resume-builder" className="text-[#14b8a6] hover:text-[#34d399] font-medium transition-colors">
+                <Link to="/resume-builder" className="text-[#ffc857] hover:text-[#ff9a7a] font-medium transition-colors">
                   Resume Builder
                 </Link>
               </li>
@@ -121,7 +121,7 @@ export const Footer: React.FC = () => {
         </div>
 
         {/* Bottom Bar */}
-        <div className="border-t border-[#1E293B] mt-10 pt-6 flex flex-col sm:flex-row items-center justify-between text-xs gap-3 text-[#94A3B8]/70">
+        <div className="border-t border-[#2b1740] mt-10 pt-6 flex flex-col sm:flex-row items-center justify-between text-xs gap-3 text-[#d0b4c4]/70">
           <p>© {new Date().getFullYear()} {SITE_CONFIG.name}. All rights reserved.</p>
           <p>Local client-side computation. No sensitive data stored.</p>
         </div>

@@ -23,29 +23,29 @@ export const Input: React.FC<InputProps> = ({
   return (
     <div className="w-full flex flex-col gap-1.5">
       {label && (
-        <label htmlFor={inputId} className="text-sm font-medium text-[#111827] dark:text-[#F8FAFC]">
+        <label htmlFor={inputId} className="text-sm font-medium text-[#2a1020] dark:text-[#fff1ea]">
           {label}
         </label>
       )}
       <div className="relative flex items-center">
         {leftIcon && (
-          <div className="absolute left-3.5 text-[#64748B] dark:text-[#94A3B8] pointer-events-none">
+          <div className="absolute left-3.5 text-[#6a4558] dark:text-[#d0b4c4] pointer-events-none">
             {leftIcon}
           </div>
         )}
         <input
           id={inputId}
-          className={`w-full rounded-lg border bg-white dark:bg-[#102a23] px-3.5 py-2.5 text-sm text-[#111827] dark:text-[#F8FAFC] placeholder-slate-400 transition-colors focus:outline-none focus:ring-2 focus:ring-[#047857]/20 ${
+          className={`w-full rounded-lg border bg-white dark:bg-[#20102f] px-3.5 py-2.5 text-sm text-[#2a1020] dark:text-[#fff1ea] placeholder-slate-400 transition-colors focus:outline-none focus:ring-2 focus:ring-[#d9381e]/20 ${
             leftIcon ? 'pl-10' : ''
           } ${rightIcon ? 'pr-10' : ''} ${
             error
               ? 'border-rose-500 focus:ring-rose-500 focus:border-rose-500'
-              : 'border-[#E2E8F0] dark:border-[#25463b] focus:border-[#047857] dark:focus:border-[#34d399]'
+              : 'border-[#efc9b3] dark:border-[#43275c] focus:border-[#d9381e] dark:focus:border-[#ff9a7a]'
           } ${className}`}
           {...props}
         />
         {rightIcon && (
-          <div className="absolute right-3.5 text-[#64748B] dark:text-[#94A3B8]">
+          <div className="absolute right-3.5 text-[#6a4558] dark:text-[#d0b4c4]">
             {rightIcon}
           </div>
         )}
@@ -53,7 +53,7 @@ export const Input: React.FC<InputProps> = ({
       {error ? (
         <span className="text-xs text-rose-500 font-medium">{error}</span>
       ) : helperText ? (
-        <span className="text-xs text-[#64748B] dark:text-[#94A3B8]">{helperText}</span>
+        <span className="text-xs text-[#6a4558] dark:text-[#d0b4c4]">{helperText}</span>
       ) : null}
     </div>
   );

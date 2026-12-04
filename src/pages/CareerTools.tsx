@@ -18,32 +18,32 @@ export const CareerTools: React.FC = () => {
         <Breadcrumbs items={[{ label: 'Career Tools' }]} />
 
         <div className="mb-10 text-center max-w-2xl mx-auto">
-          <div className="p-3 rounded-xl bg-[#ecfdf5] dark:bg-[#19382e] text-[#047857] dark:text-[#34d399] w-fit mx-auto mb-4 border border-[#d1fae5] dark:border-[#25463b]">
+          <div className="p-3 rounded-xl bg-[#fff4ec] dark:bg-[#182234] text-[#d9381e] dark:text-[#ff9a7a] w-fit mx-auto mb-4 border border-[#ffe6d6] dark:border-[#43275c]">
             <Briefcase className="w-7 h-7" />
           </div>
-          <h1 className="text-3xl sm:text-4xl font-extrabold text-[#111827] dark:text-[#F8FAFC] tracking-tight mb-3">
+          <h1 className="text-3xl sm:text-4xl font-extrabold text-[#2a1020] dark:text-[#fff1ea] tracking-tight mb-3">
             Career Tools & Resume Builder
           </h1>
-          <p className="text-base text-[#64748B] dark:text-[#94A3B8] leading-relaxed">
+          <p className="text-base text-[#6a4558] dark:text-[#d0b4c4] leading-relaxed">
             Prepare for internship applications, job interviews, and professional career steps with client-side career utilities.
           </p>
         </div>
 
         <div className="max-w-3xl mx-auto">
-          <Link to="/calculators/placement-planner" className="block mb-6 text-emerald-500 font-semibold">Check placement eligibility →</Link>
-          <div className="bg-[#F6F9FC] dark:bg-[#102a23] rounded-2xl p-8 border border-[#E2E8F0] dark:border-[#25463b] flex flex-col md:flex-row items-center justify-between gap-6 shadow-sm">
+          <Link to="/calculators/placement-planner" className="block mb-6 text-orange-500 font-semibold">Check placement eligibility →</Link>
+          <div className="bg-[#fff4ec] dark:bg-[#20102f] rounded-2xl p-8 border border-[#efc9b3] dark:border-[#43275c] flex flex-col md:flex-row items-center justify-between gap-6 shadow-sm">
             <div className="flex items-start gap-4">
-              <div className="p-3.5 rounded-xl bg-white dark:bg-[#19382e] text-[#047857] dark:text-[#34d399] border border-[#E2E8F0] dark:border-[#25463b] shadow-xs">
+              <div className="p-3.5 rounded-xl bg-white dark:bg-[#182234] text-[#d9381e] dark:text-[#ff9a7a] border border-[#efc9b3] dark:border-[#43275c] shadow-xs">
                 <FileText className="w-7 h-7" />
               </div>
               <div>
-                <h2 className="text-xl font-bold text-[#111827] dark:text-[#F8FAFC] mb-1">
+                <h2 className="text-xl font-bold text-[#2a1020] dark:text-[#fff1ea] mb-1">
                   Interactive Resume Builder
                 </h2>
-                <p className="text-sm text-[#64748B] dark:text-[#94A3B8] leading-relaxed mb-3">
+                <p className="text-sm text-[#6a4558] dark:text-[#d0b4c4] leading-relaxed mb-3">
                   Build elegant, professional resumes with live side-by-side previews. Export directly to PDF using native browser print. 100% private.
                 </p>
-                <div className="flex items-center gap-2 text-xs font-medium text-[#047857] dark:text-[#34d399]">
+                <div className="flex items-center gap-2 text-xs font-medium text-[#d9381e] dark:text-[#ff9a7a]">
                   <ShieldCheck className="w-4 h-4" />
                   <span>No server uploads. Data stays locally on your computer.</span>
                 </div>
