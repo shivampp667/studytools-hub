@@ -124,17 +124,17 @@ export const AgeCalculatorPage: React.FC = () => {
           {result.isValid && result.data && (
             <div className="mt-8 space-y-6 animate-in fade-in">
               <div className="p-6 rounded-xl bg-[#F7F8F6] dark:bg-[#111514] border border-[#E5E8E5] dark:border-[#2A3430]">
-                <span className="text-xs font-semibold uppercase tracking-wider text-[#2563eb] dark:text-[#3b82f6]">
+                <span className="text-xs font-semibold uppercase tracking-wider text-[#9333ea] dark:text-[#a855f7]">
                   Your Exact Age
                 </span>
-                <div className="text-3xl sm:text-4xl font-bold text-[#2563eb] dark:text-[#3b82f6] mt-1">
+                <div className="text-3xl sm:text-4xl font-bold text-[#9333ea] dark:text-[#a855f7] mt-1">
                   {result.data.years} Years, {result.data.months} Months, {result.data.days} Days
                 </div>
               </div>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <div className="p-5 rounded-lg bg-white dark:bg-[#111514] border border-[#E5E8E5] dark:border-[#2A3430] flex items-center gap-4">
-                  <div className="p-2.5 rounded-lg bg-[#eff6ff] dark:bg-[#172554] text-[#2563eb] dark:text-[#3b82f6]">
+                  <div className="p-2.5 rounded-lg bg-[#faf5ff] dark:bg-[#172554] text-[#9333ea] dark:text-[#a855f7]">
                     <Calendar className="w-5 h-5" />
                   </div>
                   <div>
@@ -146,7 +146,7 @@ export const AgeCalculatorPage: React.FC = () => {
                 </div>
 
                 <div className="p-5 rounded-lg bg-white dark:bg-[#111514] border border-[#E5E8E5] dark:border-[#2A3430] flex items-center gap-4">
-                  <div className="p-2.5 rounded-lg bg-[#eff6ff] dark:bg-[#172554] text-[#2563eb] dark:text-[#3b82f6]">
+                  <div className="p-2.5 rounded-lg bg-[#faf5ff] dark:bg-[#172554] text-[#9333ea] dark:text-[#a855f7]">
                     <Cake className="w-5 h-5" />
                   </div>
                   <div>
@@ -167,7 +167,7 @@ export const AgeCalculatorPage: React.FC = () => {
             <h2 className="text-xl font-bold text-[#171A19] dark:text-[#EAEFEA] mb-3">
               How Age is Calculated
             </h2>
-            <div className="p-3.5 rounded-lg bg-[#F7F8F6] dark:bg-[#111514] font-mono text-sm text-[#2563eb] dark:text-[#3b82f6] border border-[#E5E8E5] dark:border-[#2A3430] mb-3">
+            <div className="p-3.5 rounded-lg bg-[#F7F8F6] dark:bg-[#111514] font-mono text-sm text-[#9333ea] dark:text-[#a855f7] border border-[#E5E8E5] dark:border-[#2A3430] mb-3">
               {content.formula}
             </div>
             <p className="text-sm text-[#626966] dark:text-[#A2ABA6] leading-relaxed">

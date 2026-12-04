@@ -11,11 +11,11 @@ export const Footer: React.FC = () => {
           {/* Col 1: Brand Info */}
           <div className="col-span-2 md:col-span-1 space-y-3">
             <Link to="/" className="flex items-center gap-2.5 group">
-              <div className="w-7 h-7 rounded-lg bg-[#2563eb] text-white flex items-center justify-center group-hover:bg-[#1d4ed8] transition-colors">
+              <div className="w-7 h-7 rounded-lg bg-[#9333ea] text-white flex items-center justify-center group-hover:bg-[#7e22ce] transition-colors">
                 <Calculator className="w-4 h-4" />
               </div>
               <span className="text-base font-bold text-white tracking-tight">
-                StudyTools<span className="text-[#38bdf8]"> Hub</span>
+                StudyTools<span className="text-[#f472b6]"> Hub</span>
               </span>
             </Link>
             <p className="text-xs leading-relaxed text-[#94A3B8]">
@@ -50,7 +50,7 @@ export const Footer: React.FC = () => {
                 </Link>
               </li>
               <li>
-                <Link to="/calculators" className="text-[#38bdf8] hover:text-[#60a5fa] font-medium transition-colors">
+                <Link to="/calculators" className="text-[#f472b6] hover:text-[#c084fc] font-medium transition-colors">
                   All Calculators →
                 </Link>
               </li>
@@ -64,7 +64,7 @@ export const Footer: React.FC = () => {
             </h3>
             <ul className="space-y-2 text-xs">
               <li>
-                <Link to="/resume-builder" className="text-[#38bdf8] hover:text-[#60a5fa] font-medium transition-colors">
+                <Link to="/resume-builder" className="text-[#f472b6] hover:text-[#c084fc] font-medium transition-colors">
                   Resume Builder
                 </Link>
               </li>

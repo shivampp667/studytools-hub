@@ -4,7 +4,7 @@ export type Theme = 'light' | 'dark';
 
 export function useTheme() {
   const [theme, setTheme] = useState<Theme>(() => {
-    const savedTheme = localStorage.getItem('studytools-theme-blue_saas') as Theme | null;
+    const savedTheme = localStorage.getItem('studytools-theme-black_purple') as Theme | null;
     if (savedTheme === 'light' || savedTheme === 'dark') {
       return savedTheme;
     }
@@ -18,7 +18,7 @@ export function useTheme() {
     } else {
       root.classList.remove('dark');
     }
-    localStorage.setItem('studytools-theme-blue_saas', theme);
+    localStorage.setItem('studytools-theme-black_purple', theme);
   }, [theme]);
 
   const toggleTheme = () => {

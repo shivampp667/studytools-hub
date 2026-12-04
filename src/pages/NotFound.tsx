@@ -10,7 +10,7 @@ export const NotFound: React.FC = () => {
       <SEOHead title="Page Not Found (404) — StudyTools Hub" />
 
       <div className="max-w-xl mx-auto px-4 py-20 text-center">
-        <div className="p-3 rounded-lg bg-[#eff6ff] dark:bg-[#172554] text-[#2563eb] dark:text-[#3b82f6] w-fit mx-auto mb-6 border border-[#dbeafe] dark:border-[#1e3a8a]">
+        <div className="p-3 rounded-lg bg-[#faf5ff] dark:bg-[#172554] text-[#9333ea] dark:text-[#a855f7] w-fit mx-auto mb-6 border border-[#f3e8ff] dark:border-[#581c87]">
           <Calculator className="w-10 h-10" />
         </div>
 

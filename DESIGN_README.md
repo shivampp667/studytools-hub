@@ -1,4 +1,4 @@
-# StudyTools Hub — Blue SaaS
+# StudyTools Hub — Black Purple
 
 Default mode: dark. Both modes remain available.
 

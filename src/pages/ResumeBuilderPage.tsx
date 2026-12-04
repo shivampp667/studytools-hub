@@ -82,7 +82,7 @@ export const ResumeBuilderPage: React.FC = () => {
   });
 
   const [template, setTemplate] = useState<'classic' | 'modern' | 'compact'>('classic');
-  const headerStyle = template === 'modern' ? 'border-blue-700 text-left' : template === 'compact' ? 'border-slate-400 text-left' : 'border-slate-900 text-center';
+  const headerStyle = template === 'modern' ? 'border-purple-700 text-left' : template === 'compact' ? 'border-slate-400 text-left' : 'border-slate-900 text-center';
   const [newSkill, setNewSkill] = useState('');
   const [activeTab, setActiveTab] = useState<'form' | 'preview'>('form');
 
@@ -263,7 +263,7 @@ export const ResumeBuilderPage: React.FC = () => {
           <button
             onClick={() => setActiveTab('form')}
             className={`flex-1 py-2 text-sm font-medium rounded-md transition-colors ${
-              activeTab === 'form' ? 'bg-white dark:bg-[#111514] text-[#2563eb] dark:text-[#3b82f6] shadow-sm' : 'text-[#626966] dark:text-[#A2ABA6]'
+              activeTab === 'form' ? 'bg-white dark:bg-[#111514] text-[#9333ea] dark:text-[#a855f7] shadow-sm' : 'text-[#626966] dark:text-[#A2ABA6]'
             }`}
           >
             Edit Resume Form
@@ -271,7 +271,7 @@ export const ResumeBuilderPage: React.FC = () => {
           <button
             onClick={() => setActiveTab('preview')}
             className={`flex-1 py-2 text-sm font-medium rounded-md transition-colors ${
-              activeTab === 'preview' ? 'bg-white dark:bg-[#111514] text-[#2563eb] dark:text-[#3b82f6] shadow-sm' : 'text-[#626966] dark:text-[#A2ABA6]'
+              activeTab === 'preview' ? 'bg-white dark:bg-[#111514] text-[#9333ea] dark:text-[#a855f7] shadow-sm' : 'text-[#626966] dark:text-[#A2ABA6]'
             }`}
           >
             Live Document Preview
@@ -284,7 +284,7 @@ export const ResumeBuilderPage: React.FC = () => {
             {/* 1. Personal Information */}
             <div className="bg-white dark:bg-[#181E1C] rounded-xl p-6 border border-[#E5E8E5] dark:border-[#2A3430]">
               <div className="flex items-center gap-2 mb-4 text-[#171A19] dark:text-[#EAEFEA] font-bold text-base">
-                <User className="w-5 h-5 text-[#2563eb] dark:text-[#3b82f6]" />
+                <User className="w-5 h-5 text-[#9333ea] dark:text-[#a855f7]" />
                 <span>Personal Information</span>
               </div>
 
@@ -330,7 +330,7 @@ export const ResumeBuilderPage: React.FC = () => {
                   rows={3}
                   value={resume.personalInfo.summary}
                   onChange={(e) => updatePersonalInfo('summary', e.target.value)}
-                  className="w-full rounded-lg border border-[#E5E8E5] dark:border-[#2A3430] bg-white dark:bg-[#181E1C] p-3 text-sm text-[#171A19] dark:text-[#EAEFEA] placeholder-[#8C9490] focus:outline-none focus:ring-1 focus:ring-[#2563eb] dark:focus:ring-[#3b82f6] focus:border-[#2563eb] dark:focus:border-[#3b82f6] transition-colors"
+                  className="w-full rounded-lg border border-[#E5E8E5] dark:border-[#2A3430] bg-white dark:bg-[#181E1C] p-3 text-sm text-[#171A19] dark:text-[#EAEFEA] placeholder-[#8C9490] focus:outline-none focus:ring-1 focus:ring-[#9333ea] dark:focus:ring-[#a855f7] focus:border-[#9333ea] dark:focus:border-[#a855f7] transition-colors"
                   placeholder="Briefly state your qualifications and career goals..."
                 />
               </div>
@@ -340,7 +340,7 @@ export const ResumeBuilderPage: React.FC = () => {
             <div className="bg-white dark:bg-[#181E1C] rounded-xl p-6 border border-[#E5E8E5] dark:border-[#2A3430]">
               <div className="flex items-center justify-between mb-4">
                 <div className="flex items-center gap-2 text-[#171A19] dark:text-[#EAEFEA] font-bold text-base">
-                  <GraduationCap className="w-5 h-5 text-[#2563eb] dark:text-[#3b82f6]" />
+                  <GraduationCap className="w-5 h-5 text-[#9333ea] dark:text-[#a855f7]" />
                   <span>Education</span>
                 </div>
                 <Button size="sm" variant="outline" onClick={addEducation} icon={<Plus className="w-4 h-4" />}>
@@ -395,7 +395,7 @@ export const ResumeBuilderPage: React.FC = () => {
             {/* 3. Skills */}
             <div className="bg-white dark:bg-[#181E1C] rounded-xl p-6 border border-[#E5E8E5] dark:border-[#2A3430]">
               <div className="flex items-center gap-2 mb-4 text-[#171A19] dark:text-[#EAEFEA] font-bold text-base">
-                <Code className="w-5 h-5 text-[#2563eb] dark:text-[#3b82f6]" />
+                <Code className="w-5 h-5 text-[#9333ea] dark:text-[#a855f7]" />
                 <span>Skills & Competencies</span>
               </div>
 
@@ -415,7 +415,7 @@ export const ResumeBuilderPage: React.FC = () => {
                 {resume.skills.map((skill, index) => (
                   <span
                     key={index}
-                    className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md text-xs font-medium bg-[#eff6ff] dark:bg-[#172554] text-[#2563eb] dark:text-[#3b82f6] border border-[#dbeafe] dark:border-[#1e3a8a]"
+                    className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md text-xs font-medium bg-[#faf5ff] dark:bg-[#172554] text-[#9333ea] dark:text-[#a855f7] border border-[#f3e8ff] dark:border-[#581c87]"
                   >
                     {skill}
                     <button onClick={() => removeSkill(index)} className="hover:text-rose-500">
@@ -430,7 +430,7 @@ export const ResumeBuilderPage: React.FC = () => {
             <div className="bg-white dark:bg-[#181E1C] rounded-xl p-6 border border-[#E5E8E5] dark:border-[#2A3430]">
               <div className="flex items-center justify-between mb-4">
                 <div className="flex items-center gap-2 text-[#171A19] dark:text-[#EAEFEA] font-bold text-base">
-                  <Briefcase className="w-5 h-5 text-[#2563eb] dark:text-[#3b82f6]" />
+                  <Briefcase className="w-5 h-5 text-[#9333ea] dark:text-[#a855f7]" />
                   <span>Work Experience</span>
                 </div>
                 <Button size="sm" variant="outline" onClick={addExperience} icon={<Plus className="w-4 h-4" />}>
@@ -486,7 +486,7 @@ export const ResumeBuilderPage: React.FC = () => {
             <div className="bg-white dark:bg-[#181E1C] rounded-xl p-6 border border-[#E5E8E5] dark:border-[#2A3430]">
               <div className="flex items-center justify-between mb-4">
                 <div className="flex items-center gap-2 text-[#171A19] dark:text-[#EAEFEA] font-bold text-base">
-                  <Sparkles className="w-5 h-5 text-[#2563eb] dark:text-[#3b82f6]" />
+                  <Sparkles className="w-5 h-5 text-[#9333ea] dark:text-[#a855f7]" />
                   <span>Key Projects</span>
                 </div>
                 <Button size="sm" variant="outline" onClick={addProject} icon={<Plus className="w-4 h-4" />}>
@@ -531,7 +531,7 @@ export const ResumeBuilderPage: React.FC = () => {
             <div className="bg-white dark:bg-[#181E1C] rounded-xl p-6 border border-[#E5E8E5] dark:border-[#2A3430]">
               <div className="flex items-center justify-between mb-4">
                 <div className="flex items-center gap-2 text-[#171A19] dark:text-[#EAEFEA] font-bold text-base">
-                  <Award className="w-5 h-5 text-[#2563eb] dark:text-[#3b82f6]" />
+                  <Award className="w-5 h-5 text-[#9333ea] dark:text-[#a855f7]" />
                   <span>Certifications</span>
                 </div>
                 <Button size="sm" variant="outline" onClick={addCertification} icon={<Plus className="w-4 h-4" />}>

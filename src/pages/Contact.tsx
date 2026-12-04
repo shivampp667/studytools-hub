@@ -38,17 +38,17 @@ export const Contact: React.FC = () => {
         </div>
 
         {/* Backend Status Disclaimer */}
-        <div className="mb-8 p-4 rounded-xl bg-[#F6F9FC] dark:bg-[#101e35] border border-[#E2E8F0] dark:border-[#263b58] text-[#64748B] dark:text-[#94A3B8] text-xs sm:text-sm flex items-start gap-3 shadow-xs">
-          <Info className="w-5 h-5 text-[#2563eb] dark:text-[#60a5fa] shrink-0 mt-0.5" />
+        <div className="mb-8 p-4 rounded-xl bg-[#F6F9FC] dark:bg-[#171020] border border-[#E2E8F0] dark:border-[#39264b] text-[#64748B] dark:text-[#94A3B8] text-xs sm:text-sm flex items-start gap-3 shadow-xs">
+          <Info className="w-5 h-5 text-[#9333ea] dark:text-[#c084fc] shrink-0 mt-0.5" />
           <div>
             <span className="font-semibold text-[#111827] dark:text-[#F8FAFC]">Backend Status Note:</span> This interface displays the production contact UI. Because StudyTools Hub runs purely client-side without an external mail server, form submissions operate in demo mode until an active email backend (e.g. Formspree or EmailJS) is configured in production deployment.
           </div>
         </div>
 
-        <div className="bg-white dark:bg-[#101e35] rounded-xl p-6 sm:p-8 border border-[#E2E8F0] dark:border-[#263b58] shadow-xs">
+        <div className="bg-white dark:bg-[#171020] rounded-xl p-6 sm:p-8 border border-[#E2E8F0] dark:border-[#39264b] shadow-xs">
           {submitted ? (
             <div className="py-10 text-center space-y-3">
-              <div className="p-3 rounded-full bg-[#eff6ff] dark:bg-[#172a46] text-[#2563eb] dark:text-[#60a5fa] w-fit mx-auto">
+              <div className="p-3 rounded-full bg-[#faf5ff] dark:bg-[#251735] text-[#9333ea] dark:text-[#c084fc] w-fit mx-auto">
                 <CheckCircle2 className="w-8 h-8" />
               </div>
               <h2 className="text-xl font-bold text-[#111827] dark:text-[#F8FAFC]">
@@ -109,7 +109,7 @@ export const Contact: React.FC = () => {
                   placeholder="Write your message or inquiry here..."
                   value={message}
                   onChange={(e) => setMessage(e.target.value)}
-                  className="w-full rounded-lg border border-[#E5E8E5] dark:border-[#2A3430] bg-white dark:bg-[#181E1C] p-3.5 text-sm text-[#171A19] dark:text-[#EAEFEA] placeholder-[#8C9490] focus:outline-none focus:ring-1 focus:ring-[#2563eb] dark:focus:ring-[#3b82f6] focus:border-[#2563eb] dark:focus:border-[#3b82f6] transition-colors"
+                  className="w-full rounded-lg border border-[#E5E8E5] dark:border-[#2A3430] bg-white dark:bg-[#181E1C] p-3.5 text-sm text-[#171A19] dark:text-[#EAEFEA] placeholder-[#8C9490] focus:outline-none focus:ring-1 focus:ring-[#9333ea] dark:focus:ring-[#a855f7] focus:border-[#9333ea] dark:focus:border-[#a855f7] transition-colors"
                 />
               </div>
 
