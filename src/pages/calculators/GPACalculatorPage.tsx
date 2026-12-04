@@ -223,10 +223,10 @@ export const GPACalculatorPage: React.FC = () => {
             <div className="mt-8 p-6 rounded-xl bg-[#F7F8F6] dark:bg-[#111514] border border-[#E5E8E5] dark:border-[#2A3430]">
               <div className="flex items-center justify-between flex-wrap gap-4">
                 <div>
-                  <span className="text-xs font-semibold uppercase tracking-wider text-[#2563EB] dark:text-[#3B82F6]">
+                  <span className="text-xs font-semibold uppercase tracking-wider text-[#2563eb] dark:text-[#3b82f6]">
                     Weighted GPA Result
                   </span>
-                  <div className="text-4xl sm:text-5xl font-bold text-[#2563EB] dark:text-[#3B82F6] mt-1">
+                  <div className="text-4xl sm:text-5xl font-bold text-[#2563eb] dark:text-[#3b82f6] mt-1">
                     {result.data.formattedGPA}
                   </div>
                   <p className="text-sm text-[#626966] dark:text-[#A2ABA6] mt-1">
@@ -235,7 +235,7 @@ export const GPACalculatorPage: React.FC = () => {
                 </div>
 
                 <div className="p-4 rounded-lg bg-white dark:bg-[#181E1C] border border-[#E5E8E5] dark:border-[#2A3430] text-center min-w-[140px]">
-                  <Award className="w-6 h-6 text-[#2563EB] dark:text-[#3B82F6] mx-auto mb-1" />
+                  <Award className="w-6 h-6 text-[#2563eb] dark:text-[#3b82f6] mx-auto mb-1" />
                   <span className="text-xs font-medium text-[#626966] dark:text-[#A2ABA6] uppercase">
                     Academic Standing
                   </span>
@@ -260,7 +260,7 @@ export const GPACalculatorPage: React.FC = () => {
             <h2 className="text-xl font-bold text-[#171A19] dark:text-[#EAEFEA] mb-3">
               GPA Calculation Formula
             </h2>
-            <div className="p-3.5 rounded-lg bg-[#F7F8F6] dark:bg-[#111514] font-mono text-sm text-[#2563EB] dark:text-[#3B82F6] border border-[#E5E8E5] dark:border-[#2A3430] mb-3">
+            <div className="p-3.5 rounded-lg bg-[#F7F8F6] dark:bg-[#111514] font-mono text-sm text-[#2563eb] dark:text-[#3b82f6] border border-[#E5E8E5] dark:border-[#2A3430] mb-3">
               {content.formula}
             </div>
             <p className="text-sm text-[#626966] dark:text-[#A2ABA6] leading-relaxed">

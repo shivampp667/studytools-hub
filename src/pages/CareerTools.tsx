@@ -18,7 +18,7 @@ export const CareerTools: React.FC = () => {
         <Breadcrumbs items={[{ label: 'Career Tools' }]} />
 
         <div className="mb-10 text-center max-w-2xl mx-auto">
-          <div className="p-3 rounded-xl bg-[#EFF6FF] dark:bg-[#182234] text-[#2563EB] dark:text-[#60A5FA] w-fit mx-auto mb-4 border border-[#DBEAFE] dark:border-[#263244]">
+          <div className="p-3 rounded-xl bg-[#eff6ff] dark:bg-[#172a46] text-[#2563eb] dark:text-[#60a5fa] w-fit mx-auto mb-4 border border-[#dbeafe] dark:border-[#263b58]">
             <Briefcase className="w-7 h-7" />
           </div>
           <h1 className="text-3xl sm:text-4xl font-extrabold text-[#111827] dark:text-[#F8FAFC] tracking-tight mb-3">
@@ -31,9 +31,9 @@ export const CareerTools: React.FC = () => {
 
         <div className="max-w-3xl mx-auto">
           <Link to="/calculators/placement-planner" className="block mb-6 text-blue-500 font-semibold">Check placement eligibility →</Link>
-          <div className="bg-[#F6F9FC] dark:bg-[#111827] rounded-2xl p-8 border border-[#E2E8F0] dark:border-[#263244] flex flex-col md:flex-row items-center justify-between gap-6 shadow-sm">
+          <div className="bg-[#F6F9FC] dark:bg-[#101e35] rounded-2xl p-8 border border-[#E2E8F0] dark:border-[#263b58] flex flex-col md:flex-row items-center justify-between gap-6 shadow-sm">
             <div className="flex items-start gap-4">
-              <div className="p-3.5 rounded-xl bg-white dark:bg-[#182234] text-[#2563EB] dark:text-[#60A5FA] border border-[#E2E8F0] dark:border-[#263244] shadow-xs">
+              <div className="p-3.5 rounded-xl bg-white dark:bg-[#172a46] text-[#2563eb] dark:text-[#60a5fa] border border-[#E2E8F0] dark:border-[#263b58] shadow-xs">
                 <FileText className="w-7 h-7" />
               </div>
               <div>
@@ -43,7 +43,7 @@ export const CareerTools: React.FC = () => {
                 <p className="text-sm text-[#64748B] dark:text-[#94A3B8] leading-relaxed mb-3">
                   Build elegant, professional resumes with live side-by-side previews. Export directly to PDF using native browser print. 100% private.
                 </p>
-                <div className="flex items-center gap-2 text-xs font-medium text-[#2563EB] dark:text-[#60A5FA]">
+                <div className="flex items-center gap-2 text-xs font-medium text-[#2563eb] dark:text-[#60a5fa]">
                   <ShieldCheck className="w-4 h-4" />
                   <span>No server uploads. Data stays locally on your computer.</span>
                 </div>

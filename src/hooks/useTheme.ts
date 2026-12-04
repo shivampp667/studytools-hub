@@ -4,14 +4,11 @@ export type Theme = 'light' | 'dark';
 
 export function useTheme() {
   const [theme, setTheme] = useState<Theme>(() => {
-    const savedTheme = localStorage.getItem('studytools-theme') as Theme | null;
+    const savedTheme = localStorage.getItem('studytools-theme-blue_saas') as Theme | null;
     if (savedTheme === 'light' || savedTheme === 'dark') {
       return savedTheme;
     }
-    if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
-      return 'dark';
-    }
-    return 'light';
+    return 'dark';
   });
 
   useEffect(() => {
@@ -21,7 +18,7 @@ export function useTheme() {
     } else {
       root.classList.remove('dark');
     }
-    localStorage.setItem('studytools-theme', theme);
+    localStorage.setItem('studytools-theme-blue_saas', theme);
   }, [theme]);
 
   const toggleTheme = () => {

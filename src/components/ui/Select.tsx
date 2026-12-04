@@ -32,10 +32,10 @@ export const Select: React.FC<SelectProps> = ({
       )}
       <select
         id={selectId}
-        className={`w-full rounded-lg border bg-white dark:bg-[#111827] px-3.5 py-2.5 text-sm text-[#111827] dark:text-[#F8FAFC] transition-colors focus:outline-none focus:ring-2 focus:ring-[#2563EB]/20 ${
+        className={`w-full rounded-lg border bg-white dark:bg-[#101e35] px-3.5 py-2.5 text-sm text-[#111827] dark:text-[#F8FAFC] transition-colors focus:outline-none focus:ring-2 focus:ring-[#2563eb]/20 ${
           error
             ? 'border-rose-500 focus:ring-rose-500 focus:border-rose-500'
-            : 'border-[#E2E8F0] dark:border-[#263244] focus:border-[#2563EB] dark:focus:border-[#60A5FA]'
+            : 'border-[#E2E8F0] dark:border-[#263b58] focus:border-[#2563eb] dark:focus:border-[#60a5fa]'
         } ${className}`}
         {...props}
       >

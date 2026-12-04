@@ -93,10 +93,10 @@ export const SearchModal: React.FC<SearchModalProps> = ({ isOpen, onClose }) => 
 
   return (
     <div className="fixed inset-0 z-50 flex items-start justify-center pt-16 sm:pt-24 px-4 bg-slate-900/60 backdrop-blur-sm transition-opacity animate-in fade-in">
-      <div className="w-full max-w-2xl bg-white dark:bg-[#111827] rounded-2xl shadow-2xl border border-[#E2E8F0] dark:border-[#263244] overflow-hidden flex flex-col max-h-[80vh]">
+      <div className="w-full max-w-2xl bg-white dark:bg-[#101e35] rounded-2xl shadow-2xl border border-[#E2E8F0] dark:border-[#263b58] overflow-hidden flex flex-col max-h-[80vh]">
         {/* Input Bar */}
-        <div className="relative flex items-center px-4 py-3.5 border-b border-[#E2E8F0] dark:border-[#263244]">
-          <Search className="w-5 h-5 text-[#2563EB] dark:text-[#60A5FA] mr-3 shrink-0" />
+        <div className="relative flex items-center px-4 py-3.5 border-b border-[#E2E8F0] dark:border-[#263b58]">
+          <Search className="w-5 h-5 text-[#2563eb] dark:text-[#60a5fa] mr-3 shrink-0" />
           <input
             ref={inputRef}
             type="text"
@@ -115,7 +115,7 @@ export const SearchModal: React.FC<SearchModalProps> = ({ isOpen, onClose }) => 
           )}
           <button
             onClick={onClose}
-            className="ml-2 px-2 py-1 text-xs font-semibold text-slate-500 bg-[#F6F9FC] dark:bg-[#182234] rounded-lg hover:bg-slate-200 dark:hover:bg-[#202736] border border-[#E2E8F0] dark:border-[#263244]"
+            className="ml-2 px-2 py-1 text-xs font-semibold text-slate-500 bg-[#F6F9FC] dark:bg-[#172a46] rounded-lg hover:bg-slate-200 dark:hover:bg-[#202736] border border-[#E2E8F0] dark:border-[#263b58]"
           >
             ESC
           </button>
@@ -129,15 +129,15 @@ export const SearchModal: React.FC<SearchModalProps> = ({ isOpen, onClose }) => 
                 <button
                   key={item.id}
                   onClick={() => handleSelect(item.route)}
-                  className="w-full text-left p-3 rounded-xl hover:bg-[#EFF6FF]/70 dark:hover:bg-[#182234] border border-transparent hover:border-[#DBEAFE] dark:hover:border-[#263244] transition-all flex items-center justify-between group"
+                  className="w-full text-left p-3 rounded-xl hover:bg-[#eff6ff]/70 dark:hover:bg-[#172a46] border border-transparent hover:border-[#dbeafe] dark:hover:border-[#263b58] transition-all flex items-center justify-between group"
                 >
                   <div className="flex items-start gap-3">
-                    <div className="p-2 rounded-lg bg-[#EFF6FF] dark:bg-[#0B1120] text-[#2563EB] dark:text-[#60A5FA] mt-0.5 border border-[#DBEAFE]/70 dark:border-[#263244]">
+                    <div className="p-2 rounded-lg bg-[#eff6ff] dark:bg-[#070f20] text-[#2563eb] dark:text-[#60a5fa] mt-0.5 border border-[#dbeafe]/70 dark:border-[#263b58]">
                       {renderIcon(item.iconType)}
                     </div>
                     <div>
                       <div className="flex items-center gap-2">
-                        <span className="font-semibold text-sm text-[#111827] dark:text-[#F8FAFC] group-hover:text-[#2563EB] dark:group-hover:text-[#60A5FA] transition-colors">
+                        <span className="font-semibold text-sm text-[#111827] dark:text-[#F8FAFC] group-hover:text-[#2563eb] dark:group-hover:text-[#60a5fa] transition-colors">
                           {item.name}
                         </span>
                         <Badge variant="blue">
@@ -149,7 +149,7 @@ export const SearchModal: React.FC<SearchModalProps> = ({ isOpen, onClose }) => 
                       </p>
                     </div>
                   </div>
-                  <ArrowRight className="w-4 h-4 text-slate-400 group-hover:text-[#2563EB] dark:group-hover:text-[#60A5FA] group-hover:translate-x-1 transition-all shrink-0 ml-3" />
+                  <ArrowRight className="w-4 h-4 text-slate-400 group-hover:text-[#2563eb] dark:group-hover:text-[#60a5fa] group-hover:translate-x-1 transition-all shrink-0 ml-3" />
                 </button>
               ))}
             </div>

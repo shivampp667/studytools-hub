@@ -22,7 +22,7 @@ export const StudentTools: React.FC = () => {
         <Breadcrumbs items={[{ label: 'Student Tools' }]} />
 
         <div className="mb-10 text-center max-w-2xl mx-auto">
-          <div className="p-3 rounded-xl bg-[#EFF6FF] dark:bg-[#182234] text-[#2563EB] dark:text-[#60A5FA] w-fit mx-auto mb-4 border border-[#DBEAFE] dark:border-[#263244]">
+          <div className="p-3 rounded-xl bg-[#eff6ff] dark:bg-[#172a46] text-[#2563eb] dark:text-[#60a5fa] w-fit mx-auto mb-4 border border-[#dbeafe] dark:border-[#263b58]">
             <GraduationCap className="w-7 h-7" />
           </div>
           <h1 className="text-3xl sm:text-4xl font-extrabold text-[#111827] dark:text-[#F8FAFC] tracking-tight mb-3">

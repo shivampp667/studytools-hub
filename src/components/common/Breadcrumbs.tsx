@@ -18,7 +18,7 @@ export const Breadcrumbs: React.FC<BreadcrumbsProps> = ({ items }) => {
         <li>
           <Link
             to="/"
-            className="flex items-center gap-1 hover:text-[#2563EB] dark:hover:text-[#60A5FA] transition-colors"
+            className="flex items-center gap-1 hover:text-[#2563eb] dark:hover:text-[#60a5fa] transition-colors"
           >
             <Home className="w-4 h-4" />
             <span>Home</span>
@@ -33,7 +33,7 @@ export const Breadcrumbs: React.FC<BreadcrumbsProps> = ({ items }) => {
               {item.path ? (
                 <Link
                   to={item.path}
-                  className="hover:text-[#2563EB] dark:hover:text-[#60A5FA] transition-colors"
+                  className="hover:text-[#2563eb] dark:hover:text-[#60a5fa] transition-colors"
                 >
                   {item.label}
                 </Link>
