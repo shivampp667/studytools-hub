@@ -18,7 +18,7 @@ export const About: React.FC = () => {
 
         <div className="mb-10">
           <div className="flex items-center gap-3 mb-4">
-            <div className="p-2.5 rounded-lg bg-[#9333ea] text-white">
+            <div className="p-2.5 rounded-lg bg-[#047857] text-white">
               <Calculator className="w-5 h-5" />
             </div>
             <h1 className="text-3xl sm:text-4xl font-extrabold text-[#111827] dark:text-[#F8FAFC] tracking-tight">
@@ -31,38 +31,38 @@ export const About: React.FC = () => {
         </div>
 
         <div className="space-y-8 text-[#111827] dark:text-[#F8FAFC]">
-          <section className="bg-white dark:bg-[#171020] rounded-xl p-6 sm:p-8 border border-[#E2E8F0] dark:border-[#39264b] shadow-xs">
+          <section className="bg-white dark:bg-[#102a23] rounded-xl p-6 sm:p-8 border border-[#E2E8F0] dark:border-[#25463b] shadow-xs">
             <h2 className="text-xl font-bold text-[#111827] dark:text-[#F8FAFC] mb-6">
               Our Core Principles
             </h2>
 
             <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
-              <div className="p-5 rounded-lg bg-[#F6F9FC] dark:bg-[#090711] border border-[#E2E8F0] dark:border-[#39264b]">
-                <ShieldCheck className="w-5 h-5 text-[#9333ea] dark:text-[#c084fc] mb-2" />
+              <div className="p-5 rounded-lg bg-[#F6F9FC] dark:bg-[#081b17] border border-[#E2E8F0] dark:border-[#25463b]">
+                <ShieldCheck className="w-5 h-5 text-[#047857] dark:text-[#34d399] mb-2" />
                 <h3 className="font-semibold text-[#111827] dark:text-[#F8FAFC] text-sm mb-1">100% Client-Side Privacy</h3>
                 <p className="text-xs text-[#64748B] dark:text-[#94A3B8] leading-relaxed">
                   Every calculation and resume input is computed locally inside your browser. We never transmit your grades, loan amounts, or resume data to remote servers.
                 </p>
               </div>
 
-              <div className="p-5 rounded-lg bg-[#F6F9FC] dark:bg-[#090711] border border-[#E2E8F0] dark:border-[#39264b]">
-                <Zap className="w-5 h-5 text-[#9333ea] dark:text-[#c084fc] mb-2" />
+              <div className="p-5 rounded-lg bg-[#F6F9FC] dark:bg-[#081b17] border border-[#E2E8F0] dark:border-[#25463b]">
+                <Zap className="w-5 h-5 text-[#047857] dark:text-[#34d399] mb-2" />
                 <h3 className="font-semibold text-[#111827] dark:text-[#F8FAFC] text-sm mb-1">Zero Latency Performance</h3>
                 <p className="text-xs text-[#64748B] dark:text-[#94A3B8] leading-relaxed">
                   Because no API network roundtrips are required, calculation outputs adjust instantaneously as you type or modify form values.
                 </p>
               </div>
 
-              <div className="p-5 rounded-lg bg-[#F6F9FC] dark:bg-[#090711] border border-[#E2E8F0] dark:border-[#39264b]">
-                <Award className="w-5 h-5 text-[#9333ea] dark:text-[#c084fc] mb-2" />
+              <div className="p-5 rounded-lg bg-[#F6F9FC] dark:bg-[#081b17] border border-[#E2E8F0] dark:border-[#25463b]">
+                <Award className="w-5 h-5 text-[#047857] dark:text-[#34d399] mb-2" />
                 <h3 className="font-semibold text-[#111827] dark:text-[#F8FAFC] text-sm mb-1">Academic Quality & Transparency</h3>
                 <p className="text-xs text-[#64748B] dark:text-[#94A3B8] leading-relaxed">
                   Every tool includes explicit math formulas, step-by-step worked examples, and clear caveats regarding institutional variation (such as CGPA conversion rules).
                 </p>
               </div>
 
-              <div className="p-5 rounded-lg bg-[#F6F9FC] dark:bg-[#090711] border border-[#E2E8F0] dark:border-[#39264b]">
-                <Heart className="w-5 h-5 text-[#9333ea] dark:text-[#c084fc] mb-2" />
+              <div className="p-5 rounded-lg bg-[#F6F9FC] dark:bg-[#081b17] border border-[#E2E8F0] dark:border-[#25463b]">
+                <Heart className="w-5 h-5 text-[#047857] dark:text-[#34d399] mb-2" />
                 <h3 className="font-semibold text-[#111827] dark:text-[#F8FAFC] text-sm mb-1">Always Free & Openly Accessible</h3>
                 <p className="text-xs text-[#64748B] dark:text-[#94A3B8] leading-relaxed">
                   We believe essential educational resources should not be gated behind credit card prompts or mandatory registrations.

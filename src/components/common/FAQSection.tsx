@@ -12,9 +12,9 @@ export const FAQSection: React.FC<FAQSectionProps> = ({ faqs }) => {
   if (!faqs || faqs.length === 0) return null;
 
   return (
-    <div className="mt-12 bg-white dark:bg-[#171020] rounded-xl p-6 sm:p-8 border border-[#E2E8F0] dark:border-[#39264b] shadow-xs">
+    <div className="mt-12 bg-white dark:bg-[#102a23] rounded-xl p-6 sm:p-8 border border-[#E2E8F0] dark:border-[#25463b] shadow-xs">
       <div className="flex items-center gap-2.5 mb-6">
-        <div className="p-2 rounded-lg bg-[#faf5ff] dark:bg-[#251735] text-[#9333ea] dark:text-[#c084fc]">
+        <div className="p-2 rounded-lg bg-[#ecfdf5] dark:bg-[#19382e] text-[#047857] dark:text-[#34d399]">
           <HelpCircle className="w-5 h-5" />
         </div>
         <h2 className="text-xl font-bold text-[#111827] dark:text-[#F8FAFC]">
@@ -28,23 +28,23 @@ export const FAQSection: React.FC<FAQSectionProps> = ({ faqs }) => {
           return (
             <div
               key={index}
-              className="border border-[#E2E8F0] dark:border-[#39264b] rounded-lg overflow-hidden transition-colors"
+              className="border border-[#E2E8F0] dark:border-[#25463b] rounded-lg overflow-hidden transition-colors"
             >
               <button
                 onClick={() => setOpenIndex(isOpen ? null : index)}
-                className="w-full px-5 py-4 text-left flex items-center justify-between font-semibold text-sm text-[#111827] dark:text-[#F8FAFC] hover:text-[#9333ea] dark:hover:text-[#c084fc] transition-colors"
+                className="w-full px-5 py-4 text-left flex items-center justify-between font-semibold text-sm text-[#111827] dark:text-[#F8FAFC] hover:text-[#047857] dark:hover:text-[#34d399] transition-colors"
                 aria-expanded={isOpen}
               >
                 <span>{faq.question}</span>
                 <ChevronDown
                   className={`w-5 h-5 text-slate-400 transition-transform duration-200 shrink-0 ml-2 ${
-                    isOpen ? 'rotate-180 text-[#9333ea] dark:text-[#c084fc]' : ''
+                    isOpen ? 'rotate-180 text-[#047857] dark:text-[#34d399]' : ''
                   }`}
                 />
               </button>
 
               {isOpen && (
-                <div className="px-5 pb-5 text-sm text-[#64748B] dark:text-[#94A3B8] leading-relaxed border-t border-[#E2E8F0] dark:border-[#39264b] pt-3">
+                <div className="px-5 pb-5 text-sm text-[#64748B] dark:text-[#94A3B8] leading-relaxed border-t border-[#E2E8F0] dark:border-[#25463b] pt-3">
                   {faq.answer}
                 </div>
               )}

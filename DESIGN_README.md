@@ -1,5 +1,5 @@
-# StudyTools Hub — Black Purple
+# StudyTools Hub — White Emerald
 
-Default mode: dark. Both modes remain available.
+Default mode: light. Both modes remain available.
 
 Run `npm ci` then `npm run dev`. Production: `npm run build`. Vercel: Vite preset, output `dist`. Existing routes and calculation logic preserved.

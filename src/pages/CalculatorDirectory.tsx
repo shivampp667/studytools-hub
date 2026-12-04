@@ -52,7 +52,7 @@ export const CalculatorDirectory: React.FC = () => {
               value={query}
               onChange={(e) => setQuery(e.target.value)}
               placeholder="Search calculator name or category..."
-              className="w-full rounded-lg border border-[#E2E8F0] dark:border-[#39264b] bg-white dark:bg-[#171020] pl-10 pr-4 py-2.5 text-sm text-[#111827] dark:text-[#F8FAFC] placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-[#9333ea]/20 focus:border-[#9333ea] dark:focus:border-[#c084fc] transition-colors"
+              className="w-full rounded-lg border border-[#E2E8F0] dark:border-[#25463b] bg-white dark:bg-[#102a23] pl-10 pr-4 py-2.5 text-sm text-[#111827] dark:text-[#F8FAFC] placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-[#047857]/20 focus:border-[#047857] dark:focus:border-[#34d399] transition-colors"
             />
           </div>
 
@@ -64,8 +64,8 @@ export const CalculatorDirectory: React.FC = () => {
                 onClick={() => setSelectedCategory(cat)}
                 className={`px-3.5 py-1.5 rounded-lg text-xs font-semibold transition-colors shrink-0 ${
                   selectedCategory === cat
-                    ? 'bg-[#9333ea] text-white shadow-xs'
-                    : 'bg-white dark:bg-[#171020] text-[#64748B] dark:text-[#94A3B8] hover:bg-[#F6F9FC] dark:hover:bg-[#251735] border border-[#E2E8F0] dark:border-[#39264b]'
+                    ? 'bg-[#047857] text-white shadow-xs'
+                    : 'bg-white dark:bg-[#102a23] text-[#64748B] dark:text-[#94A3B8] hover:bg-[#F6F9FC] dark:hover:bg-[#19382e] border border-[#E2E8F0] dark:border-[#25463b]'
                 }`}
               >
                 {cat}
@@ -82,7 +82,7 @@ export const CalculatorDirectory: React.FC = () => {
             ))}
           </div>
         ) : (
-          <div className="py-16 text-center bg-white dark:bg-[#171020] rounded-xl border border-[#E2E8F0] dark:border-[#39264b]">
+          <div className="py-16 text-center bg-white dark:bg-[#102a23] rounded-xl border border-[#E2E8F0] dark:border-[#25463b]">
             <Calculator className="w-10 h-10 text-[#64748B] mx-auto mb-3" />
             <h3 className="text-base font-bold text-[#111827] dark:text-[#F8FAFC]">
               No Calculators Found

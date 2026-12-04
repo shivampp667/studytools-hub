@@ -35,12 +35,12 @@ export const Input: React.FC<InputProps> = ({
         )}
         <input
           id={inputId}
-          className={`w-full rounded-lg border bg-white dark:bg-[#171020] px-3.5 py-2.5 text-sm text-[#111827] dark:text-[#F8FAFC] placeholder-slate-400 transition-colors focus:outline-none focus:ring-2 focus:ring-[#9333ea]/20 ${
+          className={`w-full rounded-lg border bg-white dark:bg-[#102a23] px-3.5 py-2.5 text-sm text-[#111827] dark:text-[#F8FAFC] placeholder-slate-400 transition-colors focus:outline-none focus:ring-2 focus:ring-[#047857]/20 ${
             leftIcon ? 'pl-10' : ''
           } ${rightIcon ? 'pr-10' : ''} ${
             error
               ? 'border-rose-500 focus:ring-rose-500 focus:border-rose-500'
-              : 'border-[#E2E8F0] dark:border-[#39264b] focus:border-[#9333ea] dark:focus:border-[#c084fc]'
+              : 'border-[#E2E8F0] dark:border-[#25463b] focus:border-[#047857] dark:focus:border-[#34d399]'
           } ${className}`}
           {...props}
         />
