@@ -24,6 +24,36 @@ It brings useful academic calculators, resume-building tools, and productivity f
 
 ---
 
+
+## 📸 Website Screenshots
+
+### 🏠 Application Preview
+
+<img src="./Screenshot%202026-12-05%20010402.png" width="100%"/>
+
+### 💻 Application Showcase
+
+| Preview 1 | Preview 2 |
+|---|---|
+| <img src="./Screenshot%202026-12-05%20010412.png" width="100%"/> | <img src="./Screenshot%202026-12-05%20010420.png" width="100%"/> |
+| <img src="./Screenshot%202026-12-05%20010430.png" width="100%"/> | <img src="./Screenshot%202026-12-05%20010439.png" width="100%"/> |
+
+<div align="center">
+
+[![Explore Full Website](https://img.shields.io/badge/Explore_Full_Website-9333EA?style=for-the-badge&logo=vercel&logoColor=white)](https://studytools-hub-mu.vercel.app/)
+
+</div>
+
+---
+
+
+
+
+
+
+
+
+
 ## ✨ Key Features
 
 | Feature | Description |
